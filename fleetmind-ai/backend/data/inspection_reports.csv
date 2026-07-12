@@ -1,0 +1,51 @@
+Inspection_ID,Vehicle_ID,Battery_ID,Inspector,Inspection_Date,Result,Notes
+INS-001,FV-0013,BAT-0013,T. D'Souza,2025-11-10,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-002,FV-0054,BAT-0054,P. Shetty,2026-04-14,Fail - Immediate Service Required,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-003,FV-0129,BAT-0129,N. Bose,2025-12-12,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-004,FV-0120,BAT-0120,K. Iyer,2025-10-09,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-005,FV-0244,BAT-0244,A. Fernandes,2025-09-09,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-006,FV-0102,BAT-0102,P. Shetty,2025-07-16,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-007,FV-0144,BAT-0144,N. Bose,2026-05-06,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-008,FV-0112,BAT-0112,P. Shetty,2025-10-22,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-009,FV-0095,BAT-0095,T. D'Souza,2026-06-05,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-010,FV-0179,BAT-0179,N. Bose,2025-11-05,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-011,FV-0053,BAT-0053,V. Rao,2026-01-10,Fail - Immediate Service Required,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-012,FV-0045,BAT-0045,K. Iyer,2025-10-15,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-013,FV-0180,BAT-0180,S. Menon,2026-01-06,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-014,FV-0100,BAT-0100,R. Kulkarni,2026-02-23,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-015,FV-0240,BAT-0240,P. Shetty,2026-06-18,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-016,FV-0057,BAT-0057,A. Fernandes,2026-01-29,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-017,FV-0050,BAT-0050,N. Bose,2025-07-26,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-018,FV-0103,BAT-0103,P. Shetty,2026-06-26,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-019,FV-0157,BAT-0157,R. Kulkarni,2026-02-23,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-020,FV-0024,BAT-0024,K. Iyer,2026-05-24,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-021,FV-0173,BAT-0173,S. Menon,2025-09-17,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-022,FV-0014,BAT-0014,P. Shetty,2025-10-23,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-023,FV-0074,BAT-0074,K. Iyer,2026-06-06,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-024,FV-0245,BAT-0245,V. Rao,2026-07-08,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-025,FV-0002,BAT-0002,T. D'Souza,2026-03-11,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-026,FV-0099,BAT-0099,R. Kulkarni,2025-07-25,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-027,FV-0136,BAT-0136,T. D'Souza,2025-07-24,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-028,FV-0126,BAT-0126,N. Bose,2025-09-11,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-029,FV-0194,BAT-0194,S. Menon,2026-01-09,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-030,FV-0064,BAT-0064,P. Shetty,2026-04-05,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-031,FV-0041,BAT-0041,A. Fernandes,2026-02-23,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-032,FV-0046,BAT-0046,S. Menon,2026-01-02,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-033,FV-0205,BAT-0205,K. Iyer,2026-05-10,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-034,FV-0248,BAT-0248,V. Rao,2026-04-22,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-035,FV-0208,BAT-0208,R. Kulkarni,2025-10-03,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-036,FV-0142,BAT-0142,P. Shetty,2026-07-01,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-037,FV-0170,BAT-0170,A. Fernandes,2026-06-04,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-038,FV-0232,BAT-0232,N. Bose,2025-08-08,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-039,FV-0022,BAT-0022,R. Kulkarni,2026-03-09,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-040,FV-0209,BAT-0209,V. Rao,2025-07-21,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-041,FV-0188,BAT-0188,V. Rao,2026-03-14,Fail - Immediate Service Required,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-042,FV-0016,BAT-0016,A. Fernandes,2026-03-30,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-043,FV-0146,BAT-0146,S. Menon,2026-03-11,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-044,FV-0233,BAT-0233,P. Shetty,2025-08-09,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-045,FV-0122,BAT-0122,N. Bose,2025-09-19,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-046,FV-0027,BAT-0027,A. Fernandes,2025-10-04,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-047,FV-0060,BAT-0060,T. D'Souza,2026-03-13,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-048,FV-0035,BAT-0035,P. Shetty,2025-10-18,Requires Follow-up,Follow-up required on flagged component; scheduled for re-inspection within 2 weeks.
+INS-049,FV-0073,BAT-0073,N. Bose,2025-09-23,Pass,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."
+INS-050,FV-0025,BAT-0025,R. Kulkarni,2026-01-30,Pass with Minor Notes,"Standard multi-point inspection covering battery, brakes, tires, HV system, and software."

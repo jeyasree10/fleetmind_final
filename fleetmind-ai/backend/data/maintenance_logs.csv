@@ -1,0 +1,151 @@
+Maintenance_ID,Vehicle_ID,Battery_ID,Issue,Diagnosis,Repair,Cost,Downtime,Maintenance_Date
+MNT-0100,FV-0163,BAT-0163,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1672,79 hrs,2025-07-17
+MNT-0044,FV-0130,BAT-0130,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹3466,25 hrs,2025-07-18
+MNT-0094,FV-0132,BAT-0132,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹5630,81 hrs,2025-07-18
+MNT-0004,FV-0046,BAT-0046,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹5387,40 hrs,2025-07-19
+MNT-0017,FV-0188,BAT-0188,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹3957,23 hrs,2025-07-19
+MNT-0043,FV-0086,BAT-0086,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹36098,65 hrs,2025-07-21
+MNT-0125,FV-0228,BAT-0228,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹899,91 hrs,2025-07-23
+MNT-0128,FV-0017,BAT-0017,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹4351,9 hrs,2025-07-23
+MNT-0016,FV-0018,BAT-0018,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹2787,74 hrs,2025-07-30
+MNT-0040,FV-0157,BAT-0157,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹3536,71 hrs,2025-08-01
+MNT-0095,FV-0017,BAT-0017,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹8554,59 hrs,2025-08-03
+MNT-0109,FV-0160,BAT-0160,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹4321,35 hrs,2025-08-03
+MNT-0122,FV-0143,BAT-0143,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹21685,90 hrs,2025-08-04
+MNT-0106,FV-0220,BAT-0220,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹1238,75 hrs,2025-08-07
+MNT-0057,FV-0040,BAT-0040,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹8212,29 hrs,2025-08-07
+MNT-0014,FV-0111,BAT-0111,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹33860,46 hrs,2025-08-08
+MNT-0138,FV-0150,BAT-0150,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹21904,16 hrs,2025-08-17
+MNT-0067,FV-0238,BAT-0238,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹8516,54 hrs,2025-08-19
+MNT-0045,FV-0194,BAT-0194,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹5273,38 hrs,2025-08-20
+MNT-0092,FV-0042,BAT-0042,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹21320,58 hrs,2025-08-21
+MNT-0036,FV-0162,BAT-0162,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹3879,77 hrs,2025-08-25
+MNT-0114,FV-0181,BAT-0181,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹10806,17 hrs,2025-08-29
+MNT-0010,FV-0125,BAT-0125,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹24637,23 hrs,2025-08-30
+MNT-0078,FV-0220,BAT-0220,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹5182,83 hrs,2025-08-30
+MNT-0013,FV-0193,BAT-0193,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹32687,72 hrs,2025-09-09
+MNT-0062,FV-0100,BAT-0100,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹5589,29 hrs,2025-09-10
+MNT-0135,FV-0230,BAT-0230,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2057,89 hrs,2025-09-11
+MNT-0012,FV-0208,BAT-0208,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹16289,82 hrs,2025-09-14
+MNT-0144,FV-0111,BAT-0111,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹7294,21 hrs,2025-09-15
+MNT-0093,FV-0079,BAT-0079,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹26527,45 hrs,2025-09-16
+MNT-0120,FV-0084,BAT-0084,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹18578,6 hrs,2025-09-16
+MNT-0033,FV-0145,BAT-0145,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹30719,24 hrs,2025-09-17
+MNT-0055,FV-0201,BAT-0201,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2839,55 hrs,2025-09-17
+MNT-0136,FV-0205,BAT-0205,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹4231,72 hrs,2025-09-18
+MNT-0087,FV-0039,BAT-0039,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹2935,38 hrs,2025-09-19
+MNT-0096,FV-0208,BAT-0208,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹33938,62 hrs,2025-09-23
+MNT-0059,FV-0063,BAT-0063,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹3132,63 hrs,2025-09-25
+MNT-0145,FV-0209,BAT-0209,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2587,54 hrs,2025-09-26
+MNT-0005,FV-0249,BAT-0249,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1403,10 hrs,2025-09-28
+MNT-0023,FV-0121,BAT-0121,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹6658,80 hrs,2025-09-28
+MNT-0056,FV-0041,BAT-0041,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹4322,40 hrs,2025-10-03
+MNT-0112,FV-0138,BAT-0138,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹8453,46 hrs,2025-10-08
+MNT-0041,FV-0189,BAT-0189,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹29104,85 hrs,2025-10-10
+MNT-0079,FV-0004,BAT-0004,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹12796,57 hrs,2025-10-12
+MNT-0142,FV-0228,BAT-0228,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹3025,16 hrs,2025-10-15
+MNT-0088,FV-0118,BAT-0118,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹40135,90 hrs,2025-10-22
+MNT-0089,FV-0019,BAT-0019,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹12803,23 hrs,2025-10-22
+MNT-0042,FV-0174,BAT-0174,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹9622,37 hrs,2025-10-25
+MNT-0119,FV-0019,BAT-0019,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹6284,67 hrs,2025-10-28
+MNT-0063,FV-0079,BAT-0079,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹15652,29 hrs,2025-10-28
+MNT-0149,FV-0180,BAT-0180,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹38028,76 hrs,2025-10-30
+MNT-0025,FV-0222,BAT-0222,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹21031,13 hrs,2025-10-31
+MNT-0111,FV-0014,BAT-0014,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹5947,30 hrs,2025-11-02
+MNT-0073,FV-0025,BAT-0025,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1476,84 hrs,2025-11-02
+MNT-0019,FV-0174,BAT-0174,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹7276,5 hrs,2025-11-07
+MNT-0066,FV-0173,BAT-0173,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹5788,63 hrs,2025-11-09
+MNT-0148,FV-0066,BAT-0066,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1220,36 hrs,2025-11-13
+MNT-0048,FV-0028,BAT-0028,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹3958,19 hrs,2025-11-17
+MNT-0118,FV-0244,BAT-0244,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹6323,90 hrs,2025-11-28
+MNT-0113,FV-0123,BAT-0123,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹12412,10 hrs,2025-11-29
+MNT-0047,FV-0144,BAT-0144,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹3490,87 hrs,2025-12-02
+MNT-0038,FV-0001,BAT-0001,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2586,68 hrs,2025-12-04
+MNT-0050,FV-0220,BAT-0220,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹3333,69 hrs,2025-12-07
+MNT-0091,FV-0131,BAT-0131,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹7528,67 hrs,2025-12-10
+MNT-0080,FV-0123,BAT-0123,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1862,85 hrs,2025-12-12
+MNT-0028,FV-0190,BAT-0190,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹3367,3 hrs,2025-12-14
+MNT-0099,FV-0137,BAT-0137,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹5116,27 hrs,2025-12-19
+MNT-0037,FV-0147,BAT-0147,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹9053,46 hrs,2025-12-22
+MNT-0117,FV-0159,BAT-0159,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹6413,38 hrs,2025-12-25
+MNT-0053,FV-0031,BAT-0031,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹3869,23 hrs,2025-12-27
+MNT-0137,FV-0080,BAT-0080,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹5736,3 hrs,2025-12-29
+MNT-0134,FV-0005,BAT-0005,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹1976,40 hrs,2025-12-30
+MNT-0143,FV-0084,BAT-0084,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹34088,58 hrs,2025-12-31
+MNT-0147,FV-0197,BAT-0197,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2887,38 hrs,2026-01-02
+MNT-0001,FV-0103,BAT-0103,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2847,45 hrs,2026-01-03
+MNT-0110,FV-0082,BAT-0082,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹628,40 hrs,2026-01-04
+MNT-0076,FV-0171,BAT-0171,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹18950,10 hrs,2026-01-05
+MNT-0141,FV-0006,BAT-0006,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹21632,82 hrs,2026-01-07
+MNT-0071,FV-0107,BAT-0107,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1390,9 hrs,2026-01-09
+MNT-0049,FV-0039,BAT-0039,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹9084,57 hrs,2026-01-09
+MNT-0098,FV-0058,BAT-0058,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2652,83 hrs,2026-01-10
+MNT-0035,FV-0104,BAT-0104,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹7161,16 hrs,2026-01-13
+MNT-0060,FV-0067,BAT-0067,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹11986,75 hrs,2026-01-24
+MNT-0024,FV-0081,BAT-0081,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹8136,71 hrs,2026-02-01
+MNT-0052,FV-0019,BAT-0019,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹8317,18 hrs,2026-02-01
+MNT-0007,FV-0175,BAT-0175,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹13860,3 hrs,2026-02-07
+MNT-0124,FV-0156,BAT-0156,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹1582,36 hrs,2026-02-10
+MNT-0030,FV-0070,BAT-0070,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2030,51 hrs,2026-02-11
+MNT-0097,FV-0041,BAT-0041,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹3473,76 hrs,2026-02-15
+MNT-0046,FV-0208,BAT-0208,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹2760,18 hrs,2026-02-18
+MNT-0085,FV-0132,BAT-0132,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹25128,78 hrs,2026-02-27
+MNT-0020,FV-0051,BAT-0051,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹6992,21 hrs,2026-02-28
+MNT-0083,FV-0034,BAT-0034,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹5561,25 hrs,2026-03-01
+MNT-0115,FV-0176,BAT-0176,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹20080,89 hrs,2026-03-02
+MNT-0104,FV-0238,BAT-0238,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹3599,27 hrs,2026-03-02
+MNT-0105,FV-0130,BAT-0130,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹4779,29 hrs,2026-03-03
+MNT-0027,FV-0143,BAT-0143,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹36603,65 hrs,2026-03-05
+MNT-0029,FV-0053,BAT-0053,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹3402,74 hrs,2026-03-09
+MNT-0140,FV-0231,BAT-0231,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹3345,65 hrs,2026-03-10
+MNT-0006,FV-0220,BAT-0220,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹4841,67 hrs,2026-03-11
+MNT-0133,FV-0100,BAT-0100,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹529,32 hrs,2026-03-13
+MNT-0077,FV-0245,BAT-0245,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹3590,54 hrs,2026-03-16
+MNT-0015,FV-0204,BAT-0204,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹6063,30 hrs,2026-03-17
+MNT-0127,FV-0085,BAT-0085,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹3901,91 hrs,2026-03-18
+MNT-0101,FV-0224,BAT-0224,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹18320,35 hrs,2026-03-21
+MNT-0003,FV-0208,BAT-0208,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹32898,22 hrs,2026-03-22
+MNT-0061,FV-0088,BAT-0088,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹16000,78 hrs,2026-03-27
+MNT-0074,FV-0240,BAT-0240,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2183,16 hrs,2026-03-29
+MNT-0107,FV-0008,BAT-0008,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2453,66 hrs,2026-04-02
+MNT-0021,FV-0248,BAT-0248,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹6992,7 hrs,2026-04-02
+MNT-0072,FV-0098,BAT-0098,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹6912,42 hrs,2026-04-05
+MNT-0018,FV-0007,BAT-0007,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹5618,67 hrs,2026-04-11
+MNT-0121,FV-0100,BAT-0100,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹8536,60 hrs,2026-04-12
+MNT-0054,FV-0083,BAT-0083,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹27694,14 hrs,2026-04-19
+MNT-0026,FV-0228,BAT-0228,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹32564,60 hrs,2026-04-20
+MNT-0002,FV-0056,BAT-0056,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹21071,85 hrs,2026-04-25
+MNT-0129,FV-0207,BAT-0207,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹2339,91 hrs,2026-04-25
+MNT-0102,FV-0015,BAT-0015,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹29632,84 hrs,2026-04-25
+MNT-0146,FV-0086,BAT-0086,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹25428,83 hrs,2026-05-05
+MNT-0031,FV-0215,BAT-0215,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1614,14 hrs,2026-05-06
+MNT-0064,FV-0216,BAT-0216,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹23190,46 hrs,2026-05-07
+MNT-0126,FV-0202,BAT-0202,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹5877,64 hrs,2026-05-14
+MNT-0108,FV-0219,BAT-0219,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹20645,67 hrs,2026-05-15
+MNT-0086,FV-0011,BAT-0011,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹5802,24 hrs,2026-05-19
+MNT-0116,FV-0112,BAT-0112,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹27525,77 hrs,2026-05-21
+MNT-0068,FV-0197,BAT-0197,Suspension Noise,Worn suspension bushings causing noise on rough roads,Replaced suspension bushings,₹5554,85 hrs,2026-05-24
+MNT-0008,FV-0087,BAT-0087,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹11699,94 hrs,2026-05-24
+MNT-0132,FV-0151,BAT-0151,Tire Wear,Uneven tire wear due to alignment drift,Wheel alignment and tire rotation performed,₹3337,63 hrs,2026-05-27
+MNT-0150,FV-0240,BAT-0240,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹5929,66 hrs,2026-05-31
+MNT-0069,FV-0171,BAT-0171,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹39952,85 hrs,2026-06-01
+MNT-0058,FV-0237,BAT-0237,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹21090,87 hrs,2026-06-02
+MNT-0084,FV-0215,BAT-0215,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹27287,25 hrs,2026-06-03
+MNT-0070,FV-0053,BAT-0053,Motor Vibration,Abnormal vibration from drive motor at high RPM,Rebalanced rotor and replaced motor mounts,₹18478,49 hrs,2026-06-03
+MNT-0081,FV-0042,BAT-0042,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2064,88 hrs,2026-06-04
+MNT-0103,FV-0120,BAT-0120,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹8562,83 hrs,2026-06-09
+MNT-0130,FV-0026,BAT-0026,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹17513,73 hrs,2026-06-12
+MNT-0009,FV-0181,BAT-0181,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹4041,89 hrs,2026-06-12
+MNT-0022,FV-0194,BAT-0194,HV Cable Fault,Insulation resistance fault on high-voltage cable harness,Replaced HV cable harness section,₹38545,94 hrs,2026-06-12
+MNT-0065,FV-0175,BAT-0175,Coolant Leak,Minor coolant leak detected in battery cooling circuit,Replaced coolant hose and refilled coolant,₹7620,37 hrs,2026-06-14
+MNT-0139,FV-0164,BAT-0164,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹31733,86 hrs,2026-06-16
+MNT-0032,FV-0001,BAT-0001,12V Battery Failure,Auxiliary 12V battery not holding charge,Replaced 12V auxiliary battery,₹2583,55 hrs,2026-06-21
+MNT-0034,FV-0234,BAT-0234,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹682,32 hrs,2026-06-23
+MNT-0011,FV-0156,BAT-0156,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹10163,46 hrs,2026-06-23
+MNT-0082,FV-0191,BAT-0191,Software Glitch,Infotainment and telemetry module freezing intermittently,Reflashed vehicle control software,₹1406,56 hrs,2026-06-30
+MNT-0051,FV-0140,BAT-0140,Regenerative Braking Fault,"Regen braking inconsistent, reduced energy recovery",Recalibrated regen braking control unit,₹7560,11 hrs,2026-06-30
+MNT-0090,FV-0242,BAT-0242,Battery Overheating,Thermal sensor detected sustained high pack temperature,Replaced thermal paste and recalibrated cooling loop,₹13480,82 hrs,2026-07-03
+MNT-0131,FV-0147,BAT-0147,Brake Wear,Brake pads worn below safety threshold,Replaced front and rear brake pads,₹5800,27 hrs,2026-07-03
+MNT-0039,FV-0053,BAT-0053,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹6365,64 hrs,2026-07-04
+MNT-0075,FV-0040,BAT-0040,Charging Failure,Faulty onboard charger communication with DC fast charger,Replaced onboard charger control module,₹24954,38 hrs,2026-07-06
+MNT-0123,FV-0175,BAT-0175,Reduced Range,Cell imbalance detected across battery modules,Performed battery balancing and BMS firmware update,₹5935,41 hrs,2026-07-07

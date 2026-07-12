@@ -1,0 +1,101 @@
+Route_ID,Start,Destination,Distance,Traffic_Level,Expected_Time
+RT-001,Kalyan Distribution Center,Thane Yard,68.0,Moderate,146 min
+RT-002,Mumbai Depot,Powai Tech Park,67.5,Moderate,145 min
+RT-003,Hinjewadi IT Park,Powai Tech Park,14.2,Moderate,30 min
+RT-004,Wakad Logistics Center,Pune Hub,50.2,High,167 min
+RT-005,Hinjewadi IT Park,Wakad Logistics Center,49.7,Moderate,107 min
+RT-006,Wakad Logistics Center,Powai Tech Park,39.9,Low,63 min
+RT-007,Navi Mumbai Depot,BKC Corporate Hub,23.7,Low,37 min
+RT-008,Airport Cargo Terminal,Kalyan Distribution Center,28.5,Moderate,61 min
+RT-009,Pune Hub,Hinjewadi IT Park,58.1,Moderate,125 min
+RT-010,Vashi Warehouse,BKC Corporate Hub,18.4,Low,29 min
+RT-011,Pune Hub,Chakan Industrial Area,42.0,Low,66 min
+RT-012,Vashi Warehouse,Dadar Central Depot,17.2,Moderate,37 min
+RT-013,Chakan Industrial Area,BKC Corporate Hub,29.1,Moderate,62 min
+RT-014,Wakad Logistics Center,Andheri Business Park,12.0,Low,19 min
+RT-015,Chakan Industrial Area,Nashik Station,61.0,Low,96 min
+RT-016,Airport Cargo Terminal,Kalyan Distribution Center,67.3,Moderate,144 min
+RT-017,Kalyan Distribution Center,BKC Corporate Hub,12.7,High,42 min
+RT-018,Pune Hub,Navi Mumbai Depot,21.2,Moderate,45 min
+RT-019,Kalyan Distribution Center,Hinjewadi IT Park,73.5,High,245 min
+RT-020,Thane Yard,Powai Tech Park,39.6,Moderate,85 min
+RT-021,Hinjewadi IT Park,Pune Hub,11.8,Moderate,25 min
+RT-022,Kalyan Distribution Center,Wakad Logistics Center,44.5,Moderate,95 min
+RT-023,Wakad Logistics Center,Thane Yard,52.0,Low,82 min
+RT-024,Pune Hub,Nashik Station,51.5,Moderate,110 min
+RT-025,Chakan Industrial Area,Hinjewadi IT Park,81.7,Moderate,175 min
+RT-026,Mumbai Depot,Powai Tech Park,11.6,Moderate,25 min
+RT-027,Powai Tech Park,Wakad Logistics Center,50.7,Moderate,109 min
+RT-028,Airport Cargo Terminal,Dadar Central Depot,31.5,Moderate,68 min
+RT-029,BKC Corporate Hub,Kalyan Distribution Center,71.1,High,237 min
+RT-030,Hinjewadi IT Park,Mumbai Depot,49.3,Low,78 min
+RT-031,Vashi Warehouse,Wakad Logistics Center,57.8,Moderate,124 min
+RT-032,Navi Mumbai Depot,Chakan Industrial Area,13.6,High,45 min
+RT-033,Navi Mumbai Depot,Dadar Central Depot,49.4,Moderate,106 min
+RT-034,Mumbai Depot,Nashik Station,69.7,Moderate,149 min
+RT-035,Thane Yard,Chakan Industrial Area,46.2,Low,73 min
+RT-036,Nashik Station,Chakan Industrial Area,18.2,Low,29 min
+RT-037,Nashik Station,BKC Corporate Hub,76.3,Moderate,164 min
+RT-038,Dadar Central Depot,Airport Cargo Terminal,76.5,Moderate,164 min
+RT-039,Nashik Station,BKC Corporate Hub,57.9,Moderate,124 min
+RT-040,Dadar Central Depot,Vashi Warehouse,64.7,Low,102 min
+RT-041,Mumbai Depot,Chakan Industrial Area,14.8,High,49 min
+RT-042,Dadar Central Depot,Navi Mumbai Depot,19.3,Moderate,41 min
+RT-043,Dadar Central Depot,Vashi Warehouse,29.8,High,99 min
+RT-044,Thane Yard,Nashik Station,45.1,Low,71 min
+RT-045,Mumbai Depot,Dadar Central Depot,15.5,Moderate,33 min
+RT-046,Chakan Industrial Area,Navi Mumbai Depot,45.5,Moderate,98 min
+RT-047,Hinjewadi IT Park,Vashi Warehouse,69.3,Moderate,148 min
+RT-048,Thane Yard,Pune Hub,15.5,Low,24 min
+RT-049,Dadar Central Depot,Powai Tech Park,29.1,Moderate,62 min
+RT-050,Andheri Business Park,Powai Tech Park,81.4,Low,129 min
+RT-051,Chakan Industrial Area,Dadar Central Depot,49.4,Moderate,106 min
+RT-052,Airport Cargo Terminal,Mumbai Depot,16.2,Moderate,35 min
+RT-053,Chakan Industrial Area,Mumbai Depot,79.6,High,265 min
+RT-054,BKC Corporate Hub,Hinjewadi IT Park,67.8,Low,107 min
+RT-055,Pune Hub,Wakad Logistics Center,68.7,Low,108 min
+RT-056,Kalyan Distribution Center,Andheri Business Park,53.5,High,178 min
+RT-057,Wakad Logistics Center,Vashi Warehouse,34.9,Moderate,75 min
+RT-058,Andheri Business Park,Pune Hub,74.4,Moderate,159 min
+RT-059,Navi Mumbai Depot,Powai Tech Park,64.7,High,216 min
+RT-060,Chakan Industrial Area,Navi Mumbai Depot,10.3,Moderate,22 min
+RT-061,Thane Yard,Andheri Business Park,29.8,Low,47 min
+RT-062,Kalyan Distribution Center,Dadar Central Depot,18.2,Low,29 min
+RT-063,Thane Yard,Hinjewadi IT Park,6.7,Low,11 min
+RT-064,Thane Yard,Pune Hub,9.3,Moderate,20 min
+RT-065,Powai Tech Park,Vashi Warehouse,30.4,Moderate,65 min
+RT-066,Andheri Business Park,Kalyan Distribution Center,73.1,Low,115 min
+RT-067,BKC Corporate Hub,Thane Yard,25.0,Moderate,54 min
+RT-068,Chakan Industrial Area,Navi Mumbai Depot,8.9,Moderate,19 min
+RT-069,Airport Cargo Terminal,Powai Tech Park,71.7,Low,113 min
+RT-070,Pune Hub,BKC Corporate Hub,12.9,High,43 min
+RT-071,Dadar Central Depot,Kalyan Distribution Center,69.2,High,231 min
+RT-072,Dadar Central Depot,Wakad Logistics Center,67.3,Low,106 min
+RT-073,Hinjewadi IT Park,Kalyan Distribution Center,73.6,Moderate,158 min
+RT-074,Kalyan Distribution Center,Powai Tech Park,56.2,Low,89 min
+RT-075,Thane Yard,Mumbai Depot,38.4,Low,61 min
+RT-076,Andheri Business Park,BKC Corporate Hub,34.3,Moderate,73 min
+RT-077,Andheri Business Park,BKC Corporate Hub,28.8,High,96 min
+RT-078,Wakad Logistics Center,Vashi Warehouse,43.5,Moderate,93 min
+RT-079,BKC Corporate Hub,Hinjewadi IT Park,57.2,High,191 min
+RT-080,Kalyan Distribution Center,Hinjewadi IT Park,55.6,Low,88 min
+RT-081,Kalyan Distribution Center,Thane Yard,60.6,High,202 min
+RT-082,Dadar Central Depot,Thane Yard,54.2,Low,86 min
+RT-083,Hinjewadi IT Park,Vashi Warehouse,79.9,Low,126 min
+RT-084,Pune Hub,Chakan Industrial Area,69.1,Moderate,148 min
+RT-085,BKC Corporate Hub,Kalyan Distribution Center,80.7,Low,127 min
+RT-086,Kalyan Distribution Center,Vashi Warehouse,12.6,Moderate,27 min
+RT-087,Chakan Industrial Area,Thane Yard,50.8,Moderate,109 min
+RT-088,Powai Tech Park,Vashi Warehouse,66.1,High,220 min
+RT-089,Chakan Industrial Area,Powai Tech Park,79.5,Low,126 min
+RT-090,Kalyan Distribution Center,Hinjewadi IT Park,12.0,Moderate,26 min
+RT-091,Vashi Warehouse,BKC Corporate Hub,58.7,Moderate,126 min
+RT-092,Vashi Warehouse,Kalyan Distribution Center,66.0,Low,104 min
+RT-093,Kalyan Distribution Center,Andheri Business Park,17.6,Low,28 min
+RT-094,Nashik Station,Pune Hub,40.0,Moderate,86 min
+RT-095,Vashi Warehouse,Pune Hub,79.9,High,266 min
+RT-096,Wakad Logistics Center,Powai Tech Park,35.1,High,117 min
+RT-097,Mumbai Depot,Vashi Warehouse,14.5,High,48 min
+RT-098,Dadar Central Depot,Chakan Industrial Area,14.8,Moderate,32 min
+RT-099,Mumbai Depot,Vashi Warehouse,41.3,High,138 min
+RT-100,BKC Corporate Hub,Mumbai Depot,41.7,Moderate,89 min

@@ -1,0 +1,321 @@
+Alert_ID,Vehicle_ID,Alert_Type,Severity,Description,Timestamp
+ALT-0099,FV-0161,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-07-12 07:44
+ALT-0120,FV-0128,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-07-12 11:36
+ALT-0207,FV-0189,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-07-12 19:26
+ALT-0068,FV-0140,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-07-12 20:35
+ALT-0030,FV-0079,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-07-13 05:17
+ALT-0166,FV-0016,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-07-13 19:51
+ALT-0275,FV-0034,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-07-13 23:42
+ALT-0255,FV-0191,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-07-14 12:50
+ALT-0077,FV-0090,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-07-15 04:10
+ALT-0107,FV-0018,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-07-15 19:14
+ALT-0291,FV-0106,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-07-15 19:31
+ALT-0098,FV-0206,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-07-16 10:08
+ALT-0094,FV-0233,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-07-17 14:25
+ALT-0125,FV-0086,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-07-17 18:03
+ALT-0155,FV-0051,Low Battery,Warning,State of Charge fell below 15% during active route,2025-07-20 18:50
+ALT-0081,FV-0230,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-07-21 11:32
+ALT-0017,FV-0134,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-07-21 19:00
+ALT-0002,FV-0088,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-07-21 22:47
+ALT-0043,FV-0215,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-07-24 05:19
+ALT-0062,FV-0087,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-07-24 18:51
+ALT-0073,FV-0235,Low Battery,Warning,State of Charge fell below 15% during active route,2025-07-25 15:23
+ALT-0007,FV-0048,Low Battery,Warning,State of Charge fell below 15% during active route,2025-07-26 12:11
+ALT-0104,FV-0177,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-07-29 05:08
+ALT-0301,FV-0092,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-07-29 08:25
+ALT-0111,FV-0122,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-07-30 04:05
+ALT-0228,FV-0163,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-07-31 00:04
+ALT-0146,FV-0120,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-07-31 07:45
+ALT-0078,FV-0223,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-07-31 16:54
+ALT-0283,FV-0179,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-08-01 17:37
+ALT-0119,FV-0198,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-08-03 08:48
+ALT-0215,FV-0067,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-08-04 02:08
+ALT-0316,FV-0175,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-08-04 11:57
+ALT-0249,FV-0072,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-08-04 15:17
+ALT-0103,FV-0126,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-07 13:42
+ALT-0216,FV-0039,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-09 13:46
+ALT-0226,FV-0036,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-08-11 14:03
+ALT-0025,FV-0171,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-08-12 04:52
+ALT-0191,FV-0220,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-08-12 14:52
+ALT-0214,FV-0108,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-08-13 11:46
+ALT-0180,FV-0103,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-08-14 08:04
+ALT-0189,FV-0024,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-16 14:34
+ALT-0167,FV-0012,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-08-17 01:59
+ALT-0045,FV-0028,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-08-17 05:07
+ALT-0123,FV-0072,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-08-17 21:25
+ALT-0195,FV-0049,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-08-18 06:54
+ALT-0035,FV-0162,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-08-19 15:06
+ALT-0296,FV-0053,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-20 05:57
+ALT-0265,FV-0237,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-08-20 13:19
+ALT-0053,FV-0102,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-20 19:57
+ALT-0295,FV-0210,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-08-22 16:14
+ALT-0011,FV-0008,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-08-23 19:41
+ALT-0016,FV-0187,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-08-23 23:01
+ALT-0231,FV-0230,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-08-25 06:38
+ALT-0177,FV-0038,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-08-25 14:00
+ALT-0240,FV-0180,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-08-26 04:36
+ALT-0071,FV-0079,Low Battery,Warning,State of Charge fell below 15% during active route,2025-08-28 00:24
+ALT-0306,FV-0058,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-08-28 03:03
+ALT-0185,FV-0121,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-08-28 10:23
+ALT-0074,FV-0132,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-08-28 19:49
+ALT-0233,FV-0099,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-08-29 01:49
+ALT-0186,FV-0250,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-09-01 18:43
+ALT-0297,FV-0213,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-09-05 14:37
+ALT-0096,FV-0073,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-09-08 13:05
+ALT-0199,FV-0224,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-09-09 15:45
+ALT-0259,FV-0055,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-09-10 17:27
+ALT-0038,FV-0228,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-09-11 22:15
+ALT-0031,FV-0193,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-09-12 12:18
+ALT-0310,FV-0229,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-09-12 20:12
+ALT-0131,FV-0158,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-09-13 13:02
+ALT-0176,FV-0242,Low Battery,Warning,State of Charge fell below 15% during active route,2025-09-15 20:29
+ALT-0133,FV-0241,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-09-18 06:22
+ALT-0029,FV-0004,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-09-18 15:16
+ALT-0299,FV-0216,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-09-19 15:31
+ALT-0201,FV-0110,Low Battery,Warning,State of Charge fell below 15% during active route,2025-09-19 15:49
+ALT-0219,FV-0190,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-09-20 02:15
+ALT-0196,FV-0001,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-09-20 13:43
+ALT-0305,FV-0185,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-09-21 06:31
+ALT-0278,FV-0020,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-09-25 04:32
+ALT-0245,FV-0076,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-09-25 21:42
+ALT-0261,FV-0061,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-09-28 08:03
+ALT-0150,FV-0176,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-10-01 09:53
+ALT-0270,FV-0134,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-10-02 12:59
+ALT-0046,FV-0036,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-10-02 22:00
+ALT-0152,FV-0078,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-10-02 22:07
+ALT-0298,FV-0054,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-10-03 03:46
+ALT-0312,FV-0075,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-04 12:42
+ALT-0134,FV-0107,Low Battery,Warning,State of Charge fell below 15% during active route,2025-10-04 21:12
+ALT-0069,FV-0103,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-10-07 10:05
+ALT-0091,FV-0075,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-07 16:54
+ALT-0246,FV-0100,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-10-07 23:35
+ALT-0064,FV-0248,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-10-08 15:17
+ALT-0158,FV-0099,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-10-11 03:05
+ALT-0058,FV-0050,Low Battery,Warning,State of Charge fell below 15% during active route,2025-10-12 22:23
+ALT-0220,FV-0118,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-14 21:25
+ALT-0268,FV-0190,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-10-14 22:53
+ALT-0242,FV-0061,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-10-15 10:58
+ALT-0135,FV-0147,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-10-16 00:32
+ALT-0075,FV-0070,Low Battery,Warning,State of Charge fell below 15% during active route,2025-10-16 18:38
+ALT-0190,FV-0144,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-17 17:56
+ALT-0092,FV-0224,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-10-18 01:05
+ALT-0084,FV-0104,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-18 03:28
+ALT-0138,FV-0065,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-10-18 14:18
+ALT-0137,FV-0246,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-10-18 19:50
+ALT-0144,FV-0004,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-10-22 18:07
+ALT-0083,FV-0246,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-10-25 02:27
+ALT-0178,FV-0196,Low Battery,Warning,State of Charge fell below 15% during active route,2025-10-26 08:03
+ALT-0018,FV-0036,Low Battery,Warning,State of Charge fell below 15% during active route,2025-10-26 14:29
+ALT-0315,FV-0189,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-10-26 20:12
+ALT-0198,FV-0030,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-10-27 14:56
+ALT-0042,FV-0011,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-10-28 15:36
+ALT-0003,FV-0107,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-10-29 02:11
+ALT-0209,FV-0116,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-10-30 00:23
+ALT-0290,FV-0169,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-10-31 16:59
+ALT-0244,FV-0111,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-01 19:15
+ALT-0250,FV-0236,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-11-01 21:26
+ALT-0192,FV-0010,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-11-02 01:21
+ALT-0274,FV-0205,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-11-02 15:42
+ALT-0021,FV-0095,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-11-06 04:19
+ALT-0218,FV-0180,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-11-08 15:05
+ALT-0243,FV-0175,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-11-09 15:17
+ALT-0281,FV-0110,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-09 15:54
+ALT-0277,FV-0155,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-11-09 17:08
+ALT-0005,FV-0190,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-11-09 18:03
+ALT-0028,FV-0186,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-11-09 20:08
+ALT-0282,FV-0117,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-11-10 23:25
+ALT-0206,FV-0249,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-11-11 01:00
+ALT-0097,FV-0212,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-11-14 16:25
+ALT-0145,FV-0214,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-11-15 04:42
+ALT-0126,FV-0241,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-17 00:56
+ALT-0162,FV-0032,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-18 12:11
+ALT-0313,FV-0102,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-11-18 12:26
+ALT-0136,FV-0138,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-11-19 12:18
+ALT-0109,FV-0076,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-11-21 00:27
+ALT-0088,FV-0125,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-28 11:00
+ALT-0252,FV-0111,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-11-29 04:17
+ALT-0210,FV-0225,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-11-29 16:06
+ALT-0194,FV-0136,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2025-11-30 03:48
+ALT-0001,FV-0185,Low Battery,Warning,State of Charge fell below 15% during active route,2025-11-30 08:39
+ALT-0056,FV-0203,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-11-30 21:10
+ALT-0269,FV-0066,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2025-12-01 16:01
+ALT-0279,FV-0077,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-01 16:25
+ALT-0006,FV-0173,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-12-03 22:01
+ALT-0055,FV-0071,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-04 09:06
+ALT-0076,FV-0096,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2025-12-04 15:27
+ALT-0174,FV-0050,Low Battery,Warning,State of Charge fell below 15% during active route,2025-12-05 07:08
+ALT-0116,FV-0091,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-05 21:09
+ALT-0248,FV-0094,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-12-06 03:32
+ALT-0142,FV-0099,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2025-12-08 04:47
+ALT-0197,FV-0027,Low Battery,Warning,State of Charge fell below 15% during active route,2025-12-08 19:20
+ALT-0093,FV-0220,Low Battery,Warning,State of Charge fell below 15% during active route,2025-12-09 18:19
+ALT-0024,FV-0250,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-11 03:39
+ALT-0188,FV-0094,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-12-12 00:57
+ALT-0036,FV-0089,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-12-12 06:43
+ALT-0211,FV-0237,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-12-14 17:12
+ALT-0151,FV-0195,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-12-15 22:54
+ALT-0128,FV-0012,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-12-16 08:17
+ALT-0263,FV-0096,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-16 08:37
+ALT-0118,FV-0100,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2025-12-16 19:52
+ALT-0208,FV-0206,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-12-22 13:38
+ALT-0217,FV-0172,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2025-12-23 03:37
+ALT-0105,FV-0033,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2025-12-25 00:54
+ALT-0223,FV-0162,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2025-12-29 02:13
+ALT-0258,FV-0019,Geofence Breach,Warning,Vehicle exited designated operational zone,2025-12-31 14:28
+ALT-0020,FV-0046,Low Battery,Warning,State of Charge fell below 15% during active route,2025-12-31 16:44
+ALT-0047,FV-0151,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-01-05 23:36
+ALT-0171,FV-0192,Low Battery,Warning,State of Charge fell below 15% during active route,2026-01-06 09:04
+ALT-0264,FV-0043,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-01-07 13:56
+ALT-0225,FV-0226,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-01-09 20:55
+ALT-0271,FV-0034,Low Battery,Warning,State of Charge fell below 15% during active route,2026-01-10 21:50
+ALT-0300,FV-0194,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-01-15 21:33
+ALT-0260,FV-0180,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-01-16 06:57
+ALT-0247,FV-0190,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-01-16 14:30
+ALT-0205,FV-0151,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-01-19 03:09
+ALT-0039,FV-0099,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-01-20 07:29
+ALT-0060,FV-0064,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-01-20 08:45
+ALT-0256,FV-0141,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-01-21 03:27
+ALT-0012,FV-0129,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-01-21 09:45
+ALT-0085,FV-0127,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-01-23 00:28
+ALT-0168,FV-0232,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-01-24 14:28
+ALT-0140,FV-0032,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-01-25 02:34
+ALT-0156,FV-0103,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-01-27 14:50
+ALT-0110,FV-0179,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-01-31 19:49
+ALT-0033,FV-0143,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-02-04 01:10
+ALT-0149,FV-0162,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-02-05 00:20
+ALT-0061,FV-0124,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-05 11:52
+ALT-0049,FV-0045,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-02-06 00:48
+ALT-0204,FV-0125,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-02-06 23:29
+ALT-0051,FV-0195,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-02-08 18:46
+ALT-0034,FV-0092,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-02-09 04:05
+ALT-0280,FV-0030,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-02-09 13:43
+ALT-0285,FV-0239,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-02-10 06:25
+ALT-0254,FV-0093,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-02-11 09:35
+ALT-0284,FV-0227,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-02-13 05:42
+ALT-0122,FV-0026,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-13 14:03
+ALT-0004,FV-0182,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-02-14 09:37
+ALT-0169,FV-0082,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-02-14 17:45
+ALT-0293,FV-0221,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-15 18:14
+ALT-0181,FV-0113,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-02-15 20:43
+ALT-0143,FV-0189,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-02-17 12:32
+ALT-0129,FV-0209,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-02-17 17:28
+ALT-0010,FV-0231,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-02-22 00:12
+ALT-0222,FV-0103,Low Battery,Warning,State of Charge fell below 15% during active route,2026-02-23 05:45
+ALT-0266,FV-0125,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-25 16:10
+ALT-0308,FV-0176,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-25 19:56
+ALT-0112,FV-0225,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-02-26 00:34
+ALT-0008,FV-0004,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-02-27 10:07
+ALT-0175,FV-0157,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-02-27 16:39
+ALT-0127,FV-0018,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-02-28 06:23
+ALT-0121,FV-0078,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-03-04 09:21
+ALT-0067,FV-0180,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-03-04 19:44
+ALT-0239,FV-0093,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-03-05 02:23
+ALT-0288,FV-0138,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-03-08 19:46
+ALT-0213,FV-0169,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-03-09 16:53
+ALT-0160,FV-0073,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-03-09 18:33
+ALT-0009,FV-0198,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-03-09 22:27
+ALT-0080,FV-0208,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-03-10 16:04
+ALT-0026,FV-0048,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-03-13 15:44
+ALT-0141,FV-0233,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-03-14 09:44
+ALT-0251,FV-0186,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-03-15 03:56
+ALT-0309,FV-0026,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-03-15 22:01
+ALT-0289,FV-0084,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-03-16 01:18
+ALT-0019,FV-0202,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-03-17 23:54
+ALT-0286,FV-0180,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-03-19 07:02
+ALT-0048,FV-0095,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-03-19 08:08
+ALT-0130,FV-0112,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-03-19 17:50
+ALT-0153,FV-0016,Low Battery,Warning,State of Charge fell below 15% during active route,2026-03-20 18:17
+ALT-0087,FV-0006,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-03-21 19:16
+ALT-0013,FV-0075,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-03-22 09:46
+ALT-0320,FV-0043,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-03-26 01:30
+ALT-0102,FV-0156,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-03-27 20:45
+ALT-0090,FV-0171,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-03-28 06:08
+ALT-0212,FV-0208,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-03-30 23:45
+ALT-0040,FV-0112,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-03-31 03:25
+ALT-0262,FV-0102,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-04-01 09:24
+ALT-0014,FV-0042,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-04-01 10:39
+ALT-0032,FV-0118,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-04-03 21:33
+ALT-0221,FV-0176,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-04-04 04:14
+ALT-0203,FV-0025,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-04-04 11:45
+ALT-0086,FV-0213,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-04-04 19:19
+ALT-0200,FV-0152,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-04-05 06:56
+ALT-0148,FV-0047,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-04-05 16:27
+ALT-0235,FV-0137,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-04-05 20:14
+ALT-0015,FV-0079,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-04-07 05:54
+ALT-0241,FV-0129,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-04-07 08:12
+ALT-0065,FV-0181,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-04-07 12:59
+ALT-0154,FV-0250,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-04-08 11:14
+ALT-0314,FV-0227,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-04-08 12:37
+ALT-0139,FV-0172,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-04-08 18:46
+ALT-0303,FV-0180,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-04-08 19:14
+ALT-0193,FV-0215,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-04-09 13:13
+ALT-0317,FV-0013,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-04-10 02:23
+ALT-0238,FV-0139,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-04-13 13:02
+ALT-0253,FV-0042,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-04-18 17:37
+ALT-0022,FV-0248,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-04-20 14:23
+ALT-0224,FV-0037,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-04-20 14:42
+ALT-0234,FV-0004,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-04-21 03:05
+ALT-0072,FV-0182,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-04-22 19:09
+ALT-0070,FV-0072,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-04-23 01:13
+ALT-0089,FV-0011,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-04-23 17:08
+ALT-0132,FV-0167,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-04-26 18:49
+ALT-0063,FV-0049,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-04-27 17:47
+ALT-0163,FV-0076,Charging Failure,Critical,Charging session terminated unexpectedly due to communication error,2026-04-30 09:47
+ALT-0179,FV-0170,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-05-01 09:52
+ALT-0183,FV-0151,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-02 05:44
+ALT-0050,FV-0039,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-02 18:36
+ALT-0227,FV-0029,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-02 19:02
+ALT-0052,FV-0090,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-05-03 13:37
+ALT-0236,FV-0049,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-05 04:36
+ALT-0202,FV-0083,Low Battery,Warning,State of Charge fell below 15% during active route,2026-05-08 14:29
+ALT-0187,FV-0105,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-05-09 04:47
+ALT-0106,FV-0123,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-09 05:28
+ALT-0164,FV-0169,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-11 19:21
+ALT-0057,FV-0026,Low Battery,Warning,State of Charge fell below 15% during active route,2026-05-12 15:01
+ALT-0273,FV-0250,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-05-15 19:14
+ALT-0157,FV-0167,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-05-16 04:52
+ALT-0257,FV-0135,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-05-16 10:39
+ALT-0066,FV-0064,Low Battery,Warning,State of Charge fell below 15% during active route,2026-05-17 03:48
+ALT-0044,FV-0151,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-05-17 17:53
+ALT-0287,FV-0197,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-05-18 03:16
+ALT-0232,FV-0158,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-05-18 23:26
+ALT-0023,FV-0115,High Battery Stress,Warning,Battery Stress Index exceeded 70 for sustained period,2026-05-19 09:34
+ALT-0307,FV-0012,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-20 11:02
+ALT-0230,FV-0145,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-05-21 03:34
+ALT-0027,FV-0174,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-05-21 12:46
+ALT-0173,FV-0235,Low Battery,Warning,State of Charge fell below 15% during active route,2026-05-22 22:38
+ALT-0172,FV-0156,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-23 01:56
+ALT-0117,FV-0100,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-05-24 11:19
+ALT-0037,FV-0117,Low Battery,Warning,State of Charge fell below 15% during active route,2026-05-26 10:22
+ALT-0079,FV-0185,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-05-30 03:09
+ALT-0292,FV-0116,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-06-03 17:13
+ALT-0319,FV-0070,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-06-04 20:45
+ALT-0294,FV-0049,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-06-08 02:42
+ALT-0184,FV-0088,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-06-09 03:56
+ALT-0302,FV-0081,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-10 15:15
+ALT-0318,FV-0152,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-11 06:25
+ALT-0059,FV-0239,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-06-15 07:42
+ALT-0159,FV-0068,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-06-15 09:55
+ALT-0114,FV-0019,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-16 17:36
+ALT-0100,FV-0233,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-06-16 20:11
+ALT-0165,FV-0222,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-06-17 11:01
+ALT-0082,FV-0049,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-06-17 16:59
+ALT-0095,FV-0096,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-06-18 13:16
+ALT-0108,FV-0056,Low Battery,Warning,State of Charge fell below 15% during active route,2026-06-19 14:30
+ALT-0113,FV-0211,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-23 05:59
+ALT-0237,FV-0248,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-06-23 19:26
+ALT-0267,FV-0244,Battery Overheating,Critical,Battery pack temperature exceeded 48°C threshold,2026-06-25 16:39
+ALT-0276,FV-0134,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-25 23:30
+ALT-0115,FV-0034,Low Battery,Warning,State of Charge fell below 15% during active route,2026-06-27 18:26
+ALT-0182,FV-0142,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-06-29 05:49
+ALT-0054,FV-0121,Maintenance Due,Info,Scheduled maintenance interval reached based on mileage/time,2026-06-29 15:55
+ALT-0124,FV-0039,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-06-29 19:21
+ALT-0101,FV-0133,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-06-30 21:19
+ALT-0229,FV-0136,Low Battery,Warning,State of Charge fell below 15% during active route,2026-07-03 13:06
+ALT-0161,FV-0142,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-07-04 06:02
+ALT-0311,FV-0013,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-07-05 08:38
+ALT-0041,FV-0045,Harsh Braking Detected,Info,Multiple harsh braking events recorded in last trip,2026-07-07 04:01
+ALT-0304,FV-0172,Tire Pressure Low,Info,Tire pressure below recommended PSI on one or more wheels,2026-07-07 07:23
+ALT-0147,FV-0020,Battery Degradation,Warning,State of Health dropped below expected degradation curve,2026-07-08 11:15
+ALT-0170,FV-0005,Geofence Breach,Warning,Vehicle exited designated operational zone,2026-07-10 09:42
+ALT-0272,FV-0227,HV Insulation Fault,Critical,High-voltage insulation resistance below safety threshold,2026-07-10 12:35

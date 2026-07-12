@@ -1,0 +1,21 @@
+Station_ID,Location,Available_Chargers,Occupied_Chargers,Charging_Speed,Average_Waiting_Time,Utilization
+CS-01,Pune Hub - Bay 1,4,3,150 kW,12.6 min,75.0
+CS-02,Thane Yard - Bay 2,7,0,180 kW,0 min,0.0
+CS-03,Navi Mumbai Depot - Bay 3,8,8,180 kW,24.3 min,100.0
+CS-04,Nashik Station - Bay 4,10,5,50 kW,12.6 min,50.0
+CS-05,Mumbai Depot - Bay 5,8,3,60 kW,9.9 min,37.5
+CS-06,Pune Hub - Bay 6,11,4,180 kW,14.7 min,36.4
+CS-07,Thane Yard - Bay 7,7,1,50 kW,0 min,14.3
+CS-08,Navi Mumbai Depot - Bay 8,8,7,180 kW,22.2 min,87.5
+CS-09,Nashik Station - Bay 9,5,4,180 kW,17.7 min,80.0
+CS-10,Mumbai Depot - Bay 10,6,3,250 kW,7.9 min,50.0
+CS-11,Pune Hub - Bay 11,10,2,120 kW,7.9 min,20.0
+CS-12,Thane Yard - Bay 12,7,4,50 kW,14.5 min,57.1
+CS-13,Navi Mumbai Depot - Bay 13,11,8,120 kW,23.6 min,72.7
+CS-14,Nashik Station - Bay 14,11,10,120 kW,34.5 min,90.9
+CS-15,Mumbai Depot - Bay 15,10,2,120 kW,3.0 min,20.0
+CS-16,Pune Hub - Bay 16,5,1,60 kW,5.8 min,20.0
+CS-17,Thane Yard - Bay 17,11,5,50 kW,11.3 min,45.5
+CS-18,Navi Mumbai Depot - Bay 18,10,1,60 kW,0.5 min,10.0
+CS-19,Nashik Station - Bay 19,7,6,250 kW,20.1 min,85.7
+CS-20,Mumbai Depot - Bay 20,7,1,180 kW,4.1 min,14.3

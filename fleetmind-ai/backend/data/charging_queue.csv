@@ -1,0 +1,23 @@
+Station_ID,Vehicle_ID,Queue_Position,Estimated_Wait_Time
+CS-14,FV-0123,1,12 min
+CS-14,FV-0162,2,16 min
+CS-10,FV-0070,1,14 min
+CS-10,FV-0145,2,22 min
+CS-01,FV-0190,1,13 min
+CS-01,FV-0170,2,20 min
+CS-01,FV-0153,3,36 min
+CS-04,FV-0179,1,8 min
+CS-04,FV-0084,2,26 min
+CS-04,FV-0062,3,39 min
+CS-04,FV-0094,4,48 min
+CS-12,FV-0156,1,13 min
+CS-12,FV-0016,2,24 min
+CS-11,FV-0240,1,10 min
+CS-11,FV-0136,2,22 min
+CS-18,FV-0215,1,11 min
+CS-13,FV-0230,1,12 min
+CS-13,FV-0029,2,20 min
+CS-09,FV-0126,1,12 min
+CS-09,FV-0018,2,26 min
+CS-09,FV-0196,3,33 min
+CS-15,FV-0065,1,10 min

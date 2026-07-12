@@ -1,0 +1,16 @@
+{
+  "name": "fleetmind-ai-backend",
+  "version": "1.0.0",
+  "description": "FleetMind AI — Fleet Manager Dashboard backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.1",
+    "express": "^4.19.2",
+    "pdfkit": "^0.15.0"
+  }
+}
