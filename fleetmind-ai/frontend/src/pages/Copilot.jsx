@@ -4,13 +4,15 @@ import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, AreaChart, A
 import { api } from '../api';
 
 const SUGGESTIONS = [
-  'Which vehicles need maintenance today?',
-  'Show vehicles with battery health below 70%',
-  'Which charger is overloaded?',
-  "Show today's critical alerts",
-  'Why is EV104 High Risk?',
-  "Generate today's fleet summary",
-  'Which batteries should be replaced this month?'
+  'Show fleet summary',
+  'Show high risk vehicles',
+  'Show active vehicles',
+  'Show charging vehicles',
+  'Show maintenance vehicles',
+  'Show low battery vehicles',
+  'Show critical alerts',
+  'Which batteries should be replaced?',
+  'Which charger is overloaded?'
 ];
 
 export default function Copilot() {

@@ -17,7 +17,12 @@ export default function Fleet() {
     if (search) params.search = search;
     if (status !== 'All') params.status = status;
     const t = setTimeout(() => {
-      api.getVehicles(params).then(setVehicles);
+      console.log("Sending params:", params);
+
+      api.getVehicles(params).then((data) => {
+        console.log("Received:", data);
+        setVehicles(data);
+      });
     }, 150);
     return () => clearTimeout(t);
   }, [search, status]);
@@ -61,24 +66,45 @@ export default function Fleet() {
             </tr>
           </thead>
           <tbody>
+            
             {vehicles.map((v) => (
-              <tr key={v.id} onClick={() => setSelected(v)}>
-                <td className="mono" style={{ fontWeight: 600 }}>{v.id}</td>
-                <td>{v.driver}</td>
+              <tr key={v.Vehicle_ID} onClick={() => setSelected(v)}>
+                <td className="mono" style={{ fontWeight: 600 }}>{v.Vehicle_ID}</td>
+                <td>{v.Driver_ID}</td>
                 <td className="mono">
-                  <span style={{ color: v.batteryHealth < 70 ? 'var(--red)' : v.batteryHealth < 85 ? 'var(--amber)' : 'var(--green)' }}>
-                    {v.batteryHealth}%
-                  </span>
+                  <span
+                    style={{
+                      color:
+                        Number(v.Current_SOH) < 70
+                           ? "var(--red)"
+                           : Number(v.Current_SOH) < 85
+                           ? "var(--amber)"
+                           : "var(--green)"
+                    }}
+                  >
+                    {v.Current_SOH}%
+                </span>
                 </td>
                 <td className="mono">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, color: v.batteryTemp > 40 ? 'var(--red)' : 'var(--text-primary)' }}>
-                    <Thermometer size={12} /> {v.batteryTemp}°C
-                  </span>
+                  <span
+                    style={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      gap: 4,
+                      color:
+                           Number(v.Current_Temperature) > 40
+                            ? "var(--red)"
+                            : "var(--text-primary)"
+                     }}
+                  >
+                   <Thermometer size={12} />
+                   {v.Current_Temperature}°C
+                 </span>
                 </td>
-                <td className="mono">{v.range} km</td>
-                <td><StatusBadge status={v.status} /></td>
-                <td className="text-secondary" style={{ fontSize: 12.5 }}>{v.location}</td>
-                <td><RiskBadge risk={v.riskLevel} /></td>
+                <td className="mono">{v.Remaining_Range} km</td>
+                <td><StatusBadge status={v.Current_Status} /></td>
+                <td className="text-secondary" style={{ fontSize: 12.5 }}>{v.Current_Location}</td>
+                <td><RiskBadge risk={v.Risk_Level} /></td>
                 <td>
                   <button className="icon-btn" style={{ width: 30, height: 30 }} onClick={(e) => { e.stopPropagation(); setSelected(v); }}>
                     <ChevronRight size={14} />

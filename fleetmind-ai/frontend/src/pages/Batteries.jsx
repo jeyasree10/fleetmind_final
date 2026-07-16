@@ -20,7 +20,14 @@ export default function Batteries() {
     return () => clearTimeout(t);
   }, [search, risk]);
 
-  const healthColor = (h) => (h < 65 ? 'var(--red)' : h < 82 ? 'var(--amber)' : 'var(--green)');
+  const healthColor = (h) => {
+    h = Number(h);
+    return h < 65
+      ? "var(--red)"
+      : h < 82
+      ? "var(--amber)"
+      : "var(--green)";
+  };
 
   return (
     <div className="fade-in">
@@ -37,44 +44,44 @@ export default function Batteries() {
 
       <div className="grid-3">
         {batteries.map((b) => (
-          <div key={b.id} className="glass-card hoverable" onClick={() => setSelected(b)} style={{ cursor: 'pointer' }}>
+          <div key={b.Battery_ID} className="glass-card hoverable" onClick={() => setSelected(b)} style={{ cursor: 'pointer' }}>
             <div className="flex-between">
               <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
                 <div className="kpi-icon" style={{ background: 'var(--blue-dim)', color: 'var(--blue)', width: 32, height: 32, marginBottom: 0 }}>
                   <BatteryFull size={16} />
                 </div>
                 <div>
-                  <div style={{ fontWeight: 700, fontFamily: 'var(--font-mono)', fontSize: 14 }}>{b.id}</div>
-                  <div className="text-muted" style={{ fontSize: 11 }}>{b.vehicleId} · {b.chemistry}</div>
+                  <div style={{ fontWeight: 700, fontFamily: 'var(--font-mono)', fontSize: 14 }}>{b.Battery_ID}</div>
+                  <div className="text-muted" style={{ fontSize: 11 }}>{b.Vehicle_ID} · {b.Chemistry}</div>
                 </div>
               </div>
-              <RiskBadge risk={b.riskLevel} />
+              <RiskBadge risk={b.Risk_Level} />
             </div>
 
             <div style={{ marginTop: 16 }}>
               <div className="flex-between" style={{ marginBottom: 6 }}>
                 <span className="text-secondary" style={{ fontSize: 11.5 }}>Battery Health</span>
-                <span className="mono" style={{ fontSize: 12, fontWeight: 700, color: healthColor(b.health) }}>{b.health}%</span>
+                <span className="mono" style={{ fontSize: 12, fontWeight: 700, color: healthColor(Number(b.Battery_Health)) }}>{b.Battery_Health}%</span>
               </div>
-              <ProgressBar value={b.health} color={healthColor(b.health)} />
+              <ProgressBar value={Number(b.Battery_Health)} color={healthColor(Number(b.Battery_Health))} />
             </div>
 
             <div className="detail-grid" style={{ marginTop: 14, marginBottom: 6 }}>
               <div className="detail-item">
                 <span className="detail-label">SoC</span>
-                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.stateOfCharge}%</span>
+                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.State_of_Charge}%</span>
               </div>
               <div className="detail-item">
                 <span className="detail-label">Temp</span>
-                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.temperature}°C</span>
+                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.Current_Temperature}°C</span>
               </div>
               <div className="detail-item">
                 <span className="detail-label">Cycles</span>
-                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.chargeCycles}</span>
+                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.Charge_Cycles}</span>
               </div>
               <div className="detail-item">
                 <span className="detail-label">Stress Index</span>
-                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.stressIndex}/100</span>
+                <span className="detail-value" style={{ fontSize: 12.5 }}>{b.Battery_Stress_Index}</span>
               </div>
             </div>
 
