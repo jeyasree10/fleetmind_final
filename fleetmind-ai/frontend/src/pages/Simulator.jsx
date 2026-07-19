@@ -2,6 +2,10 @@ import React, { useState } from 'react';
 import { Sun, Waves, Bus, Truck, PlugZap, BatteryWarning, PlayCircle, Sparkles, ArrowRight } from 'lucide-react';
 import { api } from '../api';
 import { GlassCard } from '../components/ui';
+import { SIMULATIONS } from "../data/simulationData";
+import Timeline from "../components/timeline/Timeline.jsx";
+import "../components/timeline/timeline.css";
+import { useNavigate } from "react-router-dom";
 
 const SCENARIOS = [
   { id: 'normal-day', label: 'Normal Day', icon: Sun, color: 'var(--green)' },
@@ -12,20 +16,35 @@ const SCENARIOS = [
   { id: 'battery-aging', label: 'Battery Aging', icon: BatteryWarning, color: 'var(--purple)' }
 ];
 
+
 export default function Simulator() {
-  const [selected, setSelected] = useState('heat-wave');
+  const [selected, setSelected] = useState("heat-wave");
+  const navigate = useNavigate();
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
+  const [currentStep, setCurrentStep] = useState(0);
 
-  async function run() {
-    setLoading(true);
-    setResult(null);
-    try {
-      const res = await api.runSimulation(selected);
-      setResult(res);
-    } finally {
-      setLoading(false);
-    }
+  const [playing, setPlaying] = useState(false);
+
+  const currentData = SIMULATIONS[selected]?.[currentStep]??{};
+  
+
+  function resetSimulation() {
+      setCurrentStep(0);
+      setPlaying(false);
+  }
+  function run() {
+
+    navigate("/simulation", {
+
+        state: {
+
+            scenario: selected
+
+        }
+
+    });
+
   }
 
   return (
@@ -36,7 +55,10 @@ export default function Simulator() {
             <button
               key={s.id}
               className={`scenario-card${selected === s.id ? ' selected' : ''}`}
-              onClick={() => setSelected(s.id)}
+              onClick={() => {
+                setSelected(s.id);
+                setCurrentStep(0);
+              }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                 <div className="kpi-icon" style={{ background: `${s.color}22`, color: s.color, marginBottom: 0, width: 32, height: 32 }}>
@@ -56,13 +78,69 @@ export default function Simulator() {
 
       {result && (
         <div className="fade-in">
+          <Timeline
+            currentStep={currentStep}
+            setCurrentStep={setCurrentStep}
+            totalSteps={SIMULATIONS[selected].length}
+            timeline={SIMULATIONS[selected]}
+            playing={playing}
+            setPlaying={setPlaying}
+            resetSimulation={resetSimulation}
+          />
+          
+          <div className="compare-grid">
+
+          <GlassCard title="Weather">
+
+          <h2>{currentData?.weather}</h2>
+
+          </GlassCard>
+
+          <GlassCard title="Fleet Health">
+
+          <h2>{currentData?.fleetHealth}</h2>
+
+          </GlassCard>
+
+          <GlassCard title="Battery Temp">
+
+          <h2>{currentData?.batteryTemp}</h2>
+
+          </GlassCard>
+
+          <GlassCard title="Charging Demand">
+
+          <h2>{currentData?.chargingDemand}</h2>
+
+          </GlassCard>
+
+          </div>
+          <GlassCard
+               title="AI Insight"
+               icon={<Sparkles size={16} color="var(--purple)" />}
+          >
+               <p>{currentData?.insight}</p>
+               </GlassCard>
+
+               <div style={{ height: 18 }} />
+               {currentStep === 5 && (
+                <>
+                    <div style={{ height: 18 }} />
+
+                    <GlassCard title="⚠ Critical Event">
+                      <p>
+                       Battery temperature exceeded the safe operating threshold.
+                      </p>
+                    </GlassCard>
+                </>
+               )}
           <h3 className="section-title">
             <ArrowRight size={16} color="var(--cyan)" /> {result.label} — Before vs After
           </h3>
           <div className="compare-grid">
             <div className="compare-col before">
               <h4 style={{ margin: '0 0 10px 0', fontSize: 12.5, textTransform: 'uppercase', letterSpacing: 0.5, color: 'var(--text-muted)' }}>Before</h4>
-              {Object.entries(result.before).map(([k, v]) => (
+              {Object.entries(result?.before || {}).map(([k, v]) => (
                 <div key={k} className="compare-row">
                   <span className="compare-label">{k}</span>
                   <span className="compare-value">{v}</span>
@@ -71,7 +149,7 @@ export default function Simulator() {
             </div>
             <div className="compare-col after">
               <h4 style={{ margin: '0 0 10px 0', fontSize: 12.5, textTransform: 'uppercase', letterSpacing: 0.5, color: 'var(--red)' }}>After</h4>
-              {Object.entries(result.after).map(([k, v]) => (
+              {Object.entries(result?.after || {}).map(([k, v]) => (
                 <div key={k} className="compare-row">
                   <span className="compare-label">{k}</span>
                   <span className="compare-value" style={{ color: 'var(--red)' }}>{v}</span>

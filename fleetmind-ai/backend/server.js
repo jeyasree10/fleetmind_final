@@ -390,6 +390,26 @@ async function answerCopilot(query) {
   const alerts = await getAlerts();
   const stations = await getChargingStations();
   const q = query.toLowerCase();
+  const maintenanceWords = ["maintenance", "service", "repair"];
+  const chargingWords = ["charging", "charge", "charger"];
+  const vehicleWords = ["vehicle", "vehicles", "ev", "fleet"];
+
+  const hasMaintenance = maintenanceWords.some(word => q.includes(word));
+  const hasCharging = chargingWords.some(word => q.includes(word));
+  const hasVehicle = vehicleWords.some(word => q.includes(word));
+  const replaceWords = [
+    "replace",
+    "replacement",
+    "replaced"
+  ];
+
+  const batteryWords = [
+    "battery",
+    "batteries"
+  ];
+
+  const hasReplace = replaceWords.some(word => q.includes(word));
+  const hasBattery = batteryWords.some(word => q.includes(word));
   const vehicleMatch = query.match(/FV-\d{4}/i);
   let vehicle = null;
 
@@ -518,17 +538,27 @@ async function answerCopilot(query) {
 
     };
   }
-  if (q.includes('replace') && q.includes('battery')) {
+  if (hasReplace && hasBattery) {
+
     const toReplace = batteries.filter(
-      b =>
-        b.Risk_Level === "High" ||
-        Number(b.Battery_Health) < 80 ||
-        Number(b.Predicted_RUL_Months) <= 6
+        b =>
+            b.Risk_Level === "High" ||
+            Number(b.Battery_Health) < 80 ||
+            Number(b.Predicted_RUL_Months) <= 6
     );
+
     return {
-      text: `${toReplace.length} batteries are recommended for replacement this month.`,
-      list: toReplace.map(b => `${b.Battery_ID} (${b.Vehicle_ID}) — ${b.Battery_Health}% health, ${`Replace within ${b.Predicted_RUL_Months} months`}`),
-      chart: { type: 'bar', data: toReplace.map(b => ({ name: b.Battery_ID, value: b.Battery_Health })) }
+        text: `${toReplace.length} batteries are recommended for replacement.`,
+        list: toReplace.map(
+            b => `${b.Battery_ID} (${b.Battery_Health}% Health)`
+        ),
+        chart: {
+            type: "bar",
+            data: toReplace.map(b => ({
+                name: b.Battery_ID,
+                value: Number(b.Battery_Health)
+            }))
+        }
     };
   }
   if (
@@ -555,26 +585,23 @@ async function answerCopilot(query) {
         }
     };
   }
-  if (
-    q.includes("charging")
-  ) {
+  if (hasCharging && hasVehicle) {
 
     const charging = vehicles.filter(
         v => v.Current_Status === "Charging"
     );
 
     return {
-        text: `${charging.length} vehicles are charging.`,
+        text: `${charging.length} vehicles are currently charging.`,
         list: charging.map(
-            v =>
-                `${v.Vehicle_ID} (${v.Current_SOC}% SOC)`
+            v => `${v.Vehicle_ID} (${v.Current_SOC}% SOC)`
         ),
         chart: {
-          type: "bar",
-          data: charging.map(v => ({
-              name: v.Vehicle_ID,
-              value: Number(v.Current_SOC)
-          }))
+            type: "bar",
+            data: charging.map(v => ({
+                name: v.Vehicle_ID,
+                value: Number(v.Current_SOC)
+            }))
         }
     };
   }
@@ -636,8 +663,8 @@ async function answerCopilot(query) {
     };
   }
   if (
-    q.includes("total batter") ||
-    q.includes("how many batter")
+    q.includes("total battery") ||
+    q.includes("how many battery")
   ) {
 
     return {
@@ -646,10 +673,7 @@ async function answerCopilot(query) {
         chart: null
     };
   }
-  if (
-    q.includes("maintenance") &&
-    q.includes("vehicle")
-  ) {
+  if (hasMaintenance && hasVehicle) {
 
     const maintenance = vehicles.filter(
         v => v.Current_Status === "In Maintenance"
@@ -658,9 +682,15 @@ async function answerCopilot(query) {
     return {
         text: `${maintenance.length} vehicles are currently in maintenance.`,
         list: maintenance.map(
-            v => v.Vehicle_ID
+            v => `${v.Vehicle_ID} (${v.Current_Location})`
         ),
-        chart: null
+        chart: {
+            type: "bar",
+            data: maintenance.map(v => ({
+                name: v.Vehicle_ID,
+                value: Number(v.Current_SOH)
+            }))
+        }
     };
   }
   if (
@@ -845,17 +875,135 @@ app.get('/api/simulator/scenarios', async (req, res) => {
   res.json(Object.entries(SIMULATOR_SCENARIOS).map(([id, s]) => ({ id, label: s.label })));
 });
 
-app.post('/api/simulator/run', async (req, res) => {
+app.post("/api/simulator/run", async (req, res) => {
   const { scenarioId } = req.body || {};
+
   const vehicles = await getVehicles();
   const batteries = await getBatteries();
   const stations = await getChargingStations();
+
+  const before = {
+    "Fleet Health": "96%",
+    "Battery Temp": "31°C",
+    "Charging Demand": "62%",
+    "High Risk Vehicles": "2",
+    "Available Chargers": stations.length
+  };
+
+  let after = {};
+  let aiAnalysis = "";
+  let recommendations = [];
+
+  switch (scenarioId) {
+
+    case "heat-wave":
+      after = {
+        "Fleet Health": "87%",
+        "Battery Temp": "44°C",
+        "Charging Demand": "95%",
+        "High Risk Vehicles": "15",
+        "Available Chargers": stations.length
+      };
+
+      aiAnalysis =
+        "Extreme heat significantly increases battery temperature, reducing charging efficiency and increasing battery degradation.";
+
+      recommendations = [
+        "Charge vehicles during night hours.",
+        "Reduce fast charging frequency.",
+        "Prioritize vehicles with healthy batteries.",
+        "Activate cooling systems."
+      ];
+      break;
+
+    case "heavy-traffic":
+      after = {
+        "Fleet Health": "91%",
+        "Average Speed": "29 km/h",
+        "Energy Consumption": "+18%",
+        "Delivery Delay": "35 min"
+      };
+
+      aiAnalysis =
+        "Heavy traffic increases travel time and battery consumption.";
+
+      recommendations = [
+        "Reroute vehicles.",
+        "Delay non-critical deliveries.",
+        "Use alternate routes."
+      ];
+      break;
+
+    case "charger-failure":
+      after = {
+        "Offline Chargers": "3",
+        "Queue Length": "18",
+        "Average Wait": "42 min"
+      };
+
+      aiAnalysis =
+        "Charging station failure creates long waiting queues.";
+
+      recommendations = [
+        "Redirect vehicles.",
+        "Enable backup chargers.",
+        "Notify drivers."
+      ];
+      break;
+
+    case "peak-delivery":
+      after = {
+        "Active Vehicles": vehicles.length,
+        "Charging Demand": "92%",
+        "Fleet Utilization": "97%"
+      };
+
+      aiAnalysis =
+        "Fleet utilization reaches maximum capacity during delivery peak.";
+
+      recommendations = [
+        "Increase charging slots.",
+        "Prioritize urgent deliveries.",
+        "Optimize dispatch."
+      ];
+      break;
+
+    case "battery-aging":
+      after = {
+        "Healthy Batteries": batteries.length - 18,
+        "Replacement Needed": 18,
+        "Fleet Health": "84%"
+      };
+
+      aiAnalysis =
+        "Battery degradation is reducing overall fleet efficiency.";
+
+      recommendations = [
+        "Replace aged batteries.",
+        "Schedule preventive maintenance.",
+        "Monitor SOH weekly."
+      ];
+      break;
+
+    default:
+      after = before;
+
+      aiAnalysis =
+        "Fleet operating normally.";
+
+      recommendations = [
+        "Continue monitoring fleet."
+      ];
+  }
+
   res.json({
-   scenarioId,
-   totalVehicles: vehicles.length,
-   totalBatteries: batteries.length,
-   totalStations: stations.length
+    label: scenarioId,
+    before,
+    after,
+    aiAnalysis,
+    recommendations
   });
+
 });
 
 // ---------------------------------------------------------------------------

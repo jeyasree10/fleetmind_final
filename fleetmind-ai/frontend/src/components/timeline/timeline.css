@@ -1,0 +1,894 @@
+/* =========================================================
+   FleetMind AI - Premium Timeline
+   Part 1
+========================================================= */
+
+.timeline-card{
+    position:relative;
+    overflow:hidden;
+
+    background:rgba(15,23,42,.88);
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+
+    box-shadow:
+        0 24px 60px rgba(0,0,0,.45),
+        inset 0 1px rgba(255,255,255,.05);
+
+    animation:cardFloat 6s ease-in-out infinite;
+}
+
+.timeline-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+        radial-gradient(circle at 15% 20%,
+            rgba(0,212,255,.15),
+            transparent 35%),
+
+        radial-gradient(circle at 85% 80%,
+            rgba(99,102,241,.12),
+            transparent 30%),
+
+        linear-gradient(
+            135deg,
+            transparent,
+            rgba(255,255,255,.02)
+        );
+
+    pointer-events:none;
+}
+
+.timeline-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:24px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    pointer-events:none;
+
+}
+
+.timeline-card *{
+    box-sizing:border-box;
+}
+
+/* =========================================================
+   Card Floating
+========================================================= */
+
+@keyframes cardFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-3px);
+    }
+
+}
+
+/* =========================================================
+   Header
+========================================================= */
+
+.timeline-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:28px;
+
+}
+
+.timeline-header h2{
+
+    margin:0;
+
+    color:#ffffff;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    letter-spacing:.4px;
+
+}
+
+.timeline-header p{
+
+    margin-top:6px;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+}
+
+/* =========================================================
+   Buttons
+========================================================= */
+
+.timeline-actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.timeline-btn{
+
+    width:46px;
+
+    height:46px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#162033;
+
+    color:#ffffff;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:
+        transform .25s,
+        background .25s,
+        box-shadow .25s;
+
+}
+
+.timeline-btn:hover{
+
+    transform:
+        translateY(-3px)
+        scale(1.04);
+
+    background:#22314d;
+
+    box-shadow:
+        0 0 18px rgba(0,212,255,.25);
+
+}
+
+.timeline-btn:active{
+
+    transform:scale(.95);
+
+}
+
+.timeline-btn.primary{
+
+    background:
+        linear-gradient(
+            135deg,
+            #00D4FF,
+            #38BDF8
+        );
+
+    color:#02131f;
+
+    box-shadow:
+        0 0 24px rgba(0,212,255,.45);
+
+}
+
+/* =========================================================
+   Road
+========================================================= */
+
+.road-wrapper{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+}
+
+.road-wrapper::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-120px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(0,212,255,.10),
+            transparent 70%
+        );
+
+    pointer-events:none;
+
+}
+
+.road-svg{
+
+    width:100%;
+
+    min-width:1050px;
+
+    height:auto;
+
+    filter:
+        drop-shadow(
+            0 0 10px rgba(0,212,255,.08)
+        );
+
+}
+
+/* =========================================================
+   Car
+========================================================= */
+
+.car-group {
+    transform-origin: center;
+}
+
+.car-group circle {
+    filter: drop-shadow(0 0 12px #00d4ff);
+}
+
+.car-icon{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#07131d;
+
+    box-shadow:
+
+        0 0 20px #00d4ff66,
+
+        inset 0 0 8px #00d4ff55;
+
+}
+
+/* =========================================================
+   Timeline Labels
+========================================================= */
+
+.time-label{
+
+    fill:#CBD5E1;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.time-active{
+
+    fill:#00D4FF;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+/* =========================================================
+   Current Time
+========================================================= */
+
+.current-time-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:18px;
+
+}
+
+.current-time{
+
+    background:
+        linear-gradient(
+            135deg,
+            #00D4FF,
+            #38BDF8
+        );
+
+    color:#02131f;
+
+    font-weight:700;
+
+    font-size:15px;
+
+    border-radius:999px;
+
+    padding:12px 28px;
+
+    box-shadow:
+        0 0 22px rgba(0,212,255,.45);
+
+}
+
+.current-time span{
+
+    margin-left:8px;
+
+}
+
+/* =========================================================
+   Progress Bar
+========================================================= */
+
+.timeline-progress{
+
+    width:100%;
+
+    height:10px;
+
+    margin-top:22px;
+
+    background:#1f2937;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.timeline-progress-fill{
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #00D4FF,
+            #38BDF8,
+            #67E8F9
+        );
+
+    background-size:200% 100%;
+
+    animation:
+        progressFlow 3s linear infinite;
+
+    transition:width .7s ease;
+
+}
+
+@keyframes progressFlow{
+
+    from{
+
+        background-position:0% 0%;
+
+    }
+
+    to{
+
+        background-position:200% 0%;
+
+    }
+
+}
+
+/* =========================================================
+   Slider
+========================================================= */
+
+.timeline-slider{
+
+    width:100%;
+
+    margin-top:22px;
+
+    appearance:none;
+
+    height:8px;
+
+    border-radius:999px;
+
+    background:#1E293B;
+
+    outline:none;
+
+    cursor:pointer;
+
+}
+
+.timeline-slider::-webkit-slider-runnable-track{
+
+    height:8px;
+
+    border-radius:999px;
+
+    background:#1E293B;
+
+}
+
+.timeline-slider::-webkit-slider-thumb{
+
+    appearance:none;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#00D4FF;
+
+    border:3px solid #ffffff;
+
+    margin-top:-7px;
+
+    cursor:pointer;
+
+    transition:
+        transform .25s,
+        box-shadow .25s;
+
+    box-shadow:
+        0 0 16px rgba(0,212,255,.80),
+        0 0 30px rgba(0,212,255,.45);
+
+}
+
+.timeline-slider::-webkit-slider-thumb:hover{
+
+    transform:scale(1.15);
+
+}
+
+.timeline-slider::-moz-range-track{
+
+    height:8px;
+
+    border-radius:999px;
+
+    background:#1E293B;
+
+}
+
+.timeline-slider::-moz-range-thumb{
+
+    width:22px;
+
+    height:22px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#00D4FF;
+
+    box-shadow:
+        0 0 16px rgba(0,212,255,.80);
+
+}
+
+/* =========================================================
+   Footer
+========================================================= */
+
+.timeline-footer{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+}
+
+.timeline-footer strong{
+
+    color:#ffffff;
+
+}
+
+/* =========================================================
+   Active Checkpoint
+========================================================= */
+
+.pulse-ring{
+
+    fill:none;
+
+    stroke:#00D4FF;
+
+    stroke-width:4;
+
+    animation:
+        checkpointPulse 1.6s infinite;
+
+}
+
+@keyframes checkpointPulse{
+
+    0%{
+
+        opacity:1;
+
+        transform-origin:center;
+
+        transform:scale(.8);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform-origin:center;
+
+        transform:scale(1.8);
+
+    }
+
+}
+
+/* =========================================================
+   Animated Lane Divider
+========================================================= */
+
+.center-lane{
+
+    animation:
+        laneFlow 1.8s linear infinite;
+
+}
+
+@keyframes laneFlow{
+
+    from{
+
+        stroke-dashoffset:0;
+
+    }
+
+    to{
+
+        stroke-dashoffset:-42;
+
+    }
+
+}
+/* =========================================================
+   Car Floating Animation
+========================================================= */
+
+.car-group{
+
+    transform-origin:center;
+
+    animation:
+        floatCar 2s ease-in-out infinite;
+
+    transition:
+        transform .45s ease;
+
+}
+
+@keyframes floatCar{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-2px);
+
+    }
+
+}
+
+/* =========================================================
+   Car Glow
+========================================================= */
+
+.car-group circle:first-child{
+
+    animation:
+        carGlow 2s infinite alternate;
+
+}
+
+@keyframes carGlow{
+
+    from{
+
+        opacity:.35;
+
+        filter:drop-shadow(
+            0 0 8px rgba(0,212,255,.35)
+        );
+
+    }
+
+    to{
+
+        opacity:.95;
+
+        filter:drop-shadow(
+            0 0 20px rgba(0,212,255,.85)
+        );
+
+    }
+
+}
+
+/* =========================================================
+   Road Glow
+========================================================= */
+
+.road-svg{
+
+    animation:
+        roadGlow 5s ease-in-out infinite;
+
+}
+
+@keyframes roadGlow{
+
+    0%,100%{
+
+        filter:
+            drop-shadow(
+                0 0 10px rgba(0,212,255,.08)
+            );
+
+    }
+
+    50%{
+
+        filter:
+            drop-shadow(
+                0 0 18px rgba(0,212,255,.16)
+            );
+
+    }
+
+}
+
+/* =========================================================
+   Timeline Fade Animation
+========================================================= */
+
+.timeline-card{
+
+    animation:
+        cardFloat 6s ease-in-out infinite,
+        fadeIn .7s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(12px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+/* =========================================================
+   Scrollbar
+========================================================= */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+    height:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#334155;
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#475569;
+
+}
+
+
+
+/* =========================================================
+   Accessibility
+========================================================= */
+
+.timeline-btn:focus-visible,
+.timeline-slider:focus-visible{
+
+    outline:2px solid #00D4FF;
+
+    outline-offset:4px;
+
+    border-radius:12px;
+
+}
+
+/* =========================================================
+   Reduced Motion
+========================================================= */
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/* =========================================================
+   Performance Optimizations
+========================================================= */
+
+.timeline-card,
+.car-group,
+.timeline-progress-fill,
+.center-lane{
+
+    will-change:transform;
+
+}
+
+.road-svg{
+
+    contain:layout paint;
+
+}
+
+.timeline-progress{
+
+    contain:paint;
+
+}
+
+/* =========================================================
+   Selection
+========================================================= */
+
+::selection{
+
+    background:rgba(0,212,255,.35);
+
+    color:#ffffff;
+
+}
+
+/* =========================================================
+   Premium Hover Effects
+========================================================= */
+
+.timeline-card:hover{
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,.50),
+        0 0 35px rgba(0,212,255,.10);
+
+    transition:box-shadow .35s ease;
+
+}
+
+.timeline-btn svg{
+
+    transition:
+        transform .25s ease,
+        opacity .25s ease;
+
+}
+
+.timeline-btn:hover svg{
+
+    transform:scale(1.12);
+
+}
+
+.timeline-progress-fill{
+
+    box-shadow:
+        0 0 16px rgba(0,212,255,.45);
+
+}
+
+.current-time{
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+
+}
+
+.current-time:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 0 28px rgba(0,212,255,.55);
+
+}
+
+/* =========================================================
+   End of Timeline Styles
+========================================================= */

@@ -10,7 +10,7 @@ import Copilot from './pages/Copilot';
 import Simulator from './pages/Simulator';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
-
+import SimulationReplay from "./pages/SimulationReplay";
 export default function App() {
   return (
     <div className="app-shell">
@@ -27,6 +27,7 @@ export default function App() {
             <Route path="/simulator" element={<Simulator />} />
             <Route path="/reports" element={<Reports />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/simulation" element={<SimulationReplay />}/>
           </Routes>
         </main>
       </div>
