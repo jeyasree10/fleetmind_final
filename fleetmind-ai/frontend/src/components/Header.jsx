@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Bell, LogOut, CloudSun, ChevronDown } from 'lucide-react';
 import { api } from '../api';
+import { useAuth } from '../context/AuthContext';
 
 const TITLES = {
   '/': ['Dashboard', 'Fleet overview & live status'],
@@ -13,9 +14,15 @@ const TITLES = {
   '/reports': ['Reports', 'Generate downloadable fleet reports'],
   '/settings': ['Settings', 'Profile & system preferences']
 };
-
+function getInitials(name) {
+  if (!name) return "??";
+  const parts = name.trim().split(" ");
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
 export default function Header() {
   const location = useLocation();
+  const { manager, logout } = useAuth();
   const [now, setNow] = useState(new Date());
   const [weather, setWeather] = useState(null);
 
@@ -32,6 +39,8 @@ export default function Header() {
 
   const dateStr = now.toLocaleDateString('en-IN', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
   const timeStr = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+  const name = manager?.name || "Unknown Manager";
+  const role = manager?.role || "Fleet Manager";
 
   return (
     <header className="topheader">
@@ -58,17 +67,30 @@ export default function Header() {
         </button>
 
         <div className="profile-chip">
-          <div className="avatar">RK</div>
-          <div>
-            <div className="profile-name">Rohan Kulkarni</div>
-            <div className="profile-role">Fleet Manager</div>
-          </div>
+          <div className="avatar">
+    {getInitials(name)}
+</div>
+
+<div>
+    <div className="profile-name">
+        {name}
+    </div>
+
+    <div className="profile-role">
+        {role}
+    </div>
+</div>
           <ChevronDown size={14} color="var(--text-muted)" />
         </div>
 
-        <button className="icon-btn" aria-label="Logout" title="Logout">
-          <LogOut size={16} />
-        </button>
+       <button
+    className="icon-btn"
+    aria-label="Logout"
+    title="Logout"
+    onClick={logout}
+>
+    <LogOut size={16}/>
+</button> 
       </div>
     </header>
   );

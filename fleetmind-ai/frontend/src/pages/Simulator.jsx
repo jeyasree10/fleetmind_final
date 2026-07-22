@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sun, Waves, Bus, Truck, PlugZap, BatteryWarning, PlayCircle, Sparkles, ArrowRight } from 'lucide-react';
+import { Sun,ThermometerSun,TrafficCone, Truck, PlugZap, BatteryWarning, PlayCircle, Sparkles, ArrowRight } from 'lucide-react';
 import { api } from '../api';
 import { GlassCard } from '../components/ui';
 import { SIMULATIONS } from "../data/simulationData";
@@ -8,12 +8,55 @@ import "../components/timeline/timeline.css";
 import { useNavigate } from "react-router-dom";
 
 const SCENARIOS = [
-  { id: 'normal-day', label: 'Normal Day', icon: Sun, color: 'var(--green)' },
-  { id: 'heat-wave', label: 'Heat Wave', icon: Waves, color: 'var(--red)' },
-  { id: 'heavy-traffic', label: 'Heavy Traffic', icon: Bus, color: 'var(--amber)' },
-  { id: 'peak-delivery', label: 'Peak Delivery Hours', icon: Truck, color: 'var(--blue)' },
-  { id: 'charger-failure', label: 'Charger Failure', icon: PlugZap, color: 'var(--cyan)' },
-  { id: 'battery-aging', label: 'Battery Aging', icon: BatteryWarning, color: 'var(--purple)' }
+
+{
+id:"normal-day",
+label:"Normal Day",
+description:"Normal fleet operation with balanced battery usage.",
+icon:Sun,
+color:"#22c55e"
+},
+
+{
+id:"heat-wave",
+label:"Heat Wave",
+description:"Battery temperature rises and driving range decreases.",
+icon:ThermometerSun,
+color:"#ef4444"
+},
+
+{
+id:"heavy-traffic",
+label:"Heavy Traffic",
+description:"Energy consumption increases because of traffic congestion.",
+icon:TrafficCone,
+color:"#f59e0b"
+},
+
+{
+id:"peak-delivery",
+label:"Peak Delivery Hours",
+description:"Fleet demand and charging requirements increase.",
+icon:Truck,
+color:"#3b82f6"
+},
+
+{
+id:"charger-failure",
+label:"Charger Failure",
+description:"Charging station outage causing longer queues.",
+icon:PlugZap,
+color:"#06b6d4"
+},
+
+{
+id:"battery-aging",
+label:"Battery Aging",
+description:"Battery degradation increases maintenance risk.",
+icon:BatteryWarning,
+color:"#a855f7"
+}
+
 ];
 
 
@@ -49,7 +92,7 @@ export default function Simulator() {
 
   return (
     <div className="fade-in">
-      <GlassCard title="Select a Scenario" icon={<PlayCircle size={16} color="var(--cyan)" />}>
+      <GlassCard title="AI Decision Simulator" icon={<PlayCircle size={16} color="var(--cyan)" />}>
         <div className="scenario-grid">
           {SCENARIOS.map((s) => (
             <button
@@ -60,16 +103,37 @@ export default function Simulator() {
                 setCurrentStep(0);
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <div className="kpi-icon" style={{ background: `${s.color}22`, color: s.color, marginBottom: 0, width: 32, height: 32 }}>
-                  <s.icon size={16} />
-                </div>
-                <span style={{ fontWeight: 600, fontSize: 13.5 }}>{s.label}</span>
-              </div>
+              <div
+    className="scenario-icon"
+    style={{
+        background: `${s.color}20`,
+        color: s.color
+    }}
+>
+
+    <s.icon size={32} strokeWidth={2.3}/>
+
+</div>
+
+<div className="scenario-content">
+
+    <div className="scenario-title">
+
+        {s.label}
+
+    </div>
+
+    <div className="scenario-desc">
+
+        {s.description}
+
+    </div>
+
+</div>
             </button>
           ))}
         </div>
-        <button className="btn btn-primary" onClick={run} disabled={loading}>
+        <button className="btn btn-primary run-btn" onClick={run} disabled={loading}>
           <PlayCircle size={15} /> {loading ? 'Running Simulation…' : 'Run Simulation'}
         </button>
       </GlassCard>
@@ -168,6 +232,18 @@ export default function Simulator() {
               ))}
             </ul>
           </GlassCard>
+          <p
+style={{
+marginTop:-8,
+marginBottom:25,
+color:"#9fb2cb",
+fontSize:14
+}}
+>
+
+Predict the impact of real-world scenarios on your EV fleet using AI simulation.
+
+</p>
         </div>
       )}
 

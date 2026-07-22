@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": "MGR-001",
+    "username": "rohan",
+    "passwordHash": "$2b$10$h.QgGTV8RoHrkcJYZsyrPeLmJiOSeqlBlD1gAwRMkfvtTbEPMFbyW",
+    "name": "Rohan Kulkarni",
+    "role": "Fleet Manager",
+    "email": "rohan.kulkarni@fleetmind.ai",
+    "depot": "Mumbai Central"
+  },
+  {
+    "id": "MGR-1784733842104",
+    "username": "Anushree.keer",
+    "passwordHash": "$2b$10$x3PSHR/R.CfS9fU5nGkc1.bM2wJi4T80MEgPaYKep6M72/../lMpe",
+    "name": "Anushree",
+    "role": "Fleet Manager",
+    "email": "anushree@gmail.com",
+    "phone": "9135267890",
+    "region": "Mumbai",
+    "depotsManaged": "4",
+    "employeeId": "FM-4633"
+  },
+  {
+    "id": "MGR-1784734008474",
+    "username": "Anushree.k",
+    "passwordHash": "$2b$10$8unNwSP6Z2QeRhbAgT7jGOO5ZTGm7Sc5sOuibkxHkqstjjm/jsEYu",
+    "name": "Anushree",
+    "role": "Fleet Manager",
+    "email": "anushree@gmail.com",
+    "phone": "91324567891",
+    "region": "mumbai",
+    "depotsManaged": "3",
+    "employeeId": "FM-8889"
+  },
+  {
+    "id": "MGR-1784734561770",
+    "username": "Anushree.keer2",
+    "passwordHash": "$2b$10$DJWemp0sQA8sI26zmkQVfeOuBHWmGEmD0fVbRDDtWlk3sqcD5s/Tu",
+    "name": "Anushree",
+    "role": "Fleet Manager",
+    "email": "anushree@gmail.com",
+    "phone": "1234567891",
+    "region": "Mumbai",
+    "depotsManaged": "3",
+    "employeeId": "FM-9908"
+  }
+]

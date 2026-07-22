@@ -3,11 +3,12 @@ import { useLocation, useNavigate } from "react-router-dom";
 import Timeline from "../components/timeline/Timeline";
 import { SIMULATIONS } from "../data/simulationData";
 import {
-  Sparkles,
-  ArrowLeft,
-  Download,
-  AlertTriangle,
-  CheckCircle2,
+  Sun,
+ThermometerSun,
+TrafficCone,
+Truck,
+PlugZap,
+BatteryWarning
 } from "lucide-react";
 
 export default function SimulationReplay() {
@@ -95,7 +96,7 @@ export default function SimulationReplay() {
         </div>
 
         <button className="btn" onClick={() => navigate("/simulator")}>
-          <ArrowLeft size={16} />
+          
           Back
         </button>
       </div>
@@ -202,7 +203,7 @@ export default function SimulationReplay() {
                 gap: 8,
               }}
             >
-              <Sparkles size={16} />
+              
               AI Insight
             </h3>
 
@@ -224,7 +225,7 @@ export default function SimulationReplay() {
                   gap: 10,
                 }}
               >
-                <AlertTriangle size={22} color="#ef4444" />
+                
 
                 <h2
                   style={{
@@ -307,7 +308,7 @@ export default function SimulationReplay() {
                   gap: 10,
                 }}
               >
-                <CheckCircle2 size={22} color="#22c55e" />
+                
 
                 <h2 style={{ margin: 0 }}>Executive Summary</h2>
               </div>
@@ -319,75 +320,91 @@ export default function SimulationReplay() {
                 }}
               >
                 <div className="glass-card">
-                  <h4>Fleet Health</h4>
+  <h4>Fleet Health</h4>
+  <div className="summary-row">
 
-                  <h2>
+  <div className="summary-item">
+    <span className="summary-label">Initial:</span>
+    <span className="summary-value">
+      {timeline[0].fleetHealth}
+    </span>
+  </div>
 
-                  {timeline[0].fleetHealth}
+  <div className="summary-item">
+    <span className="summary-label">Final:</span>
+    <span className="summary-value final">
+      {currentData.fleetHealth}
+    </span>
+  </div>
 
-                  <span style={{ color:"#ef4444" }}>
-
-                  ↓
-
-                  {currentData.fleetHealth}
-
-                  </span>
-
-                  </h2>
-                </div>
+</div>
+  
+</div>
 
                 <div className="glass-card">
                   <h4>Battery Temp</h4>
+                  <div className="summary-row">
 
-                  <h2>
+  <div className="summary-item">
+    <span className="summary-label">Initial:</span>
+    <span className="summary-value">
+      {timeline[0].batteryTemp}
+    </span>
+  </div>
 
-                  {timeline[0].batteryTemp}
+  <div className="summary-item">
+    <span className="summary-label">Final:</span>
+    <span className="summary-value final">
+      {currentData.batteryTemp}
+    </span>
+  </div>
 
-                  <span style={{ color:"#ef4444" }}>
-
-                  ↓
-
-                  {currentData.batteryTemp}
-
-                  </span>
-
-                  </h2>
+</div>
+                  
                 </div>
 
                 <div className="glass-card">
                   <h4>Charging Demand</h4>
+                  <div className="summary-row">
 
-                  <h2>
+  <div className="summary-item">
+    <span className="summary-label">Initial:</span>
+    <span className="summary-value">
+      {timeline[0].chargingDemand}
+    </span>
+  </div>
 
-                  {timeline[0].chargingDemand}
+  <div className="summary-item">
+    <span className="summary-label">Final:</span>
+    <span className="summary-value final">
+      {currentData.chargingDemand}
+    </span>
+  </div>
 
-                  <span style={{ color:"#ef4444" }}>
-
-                  ↓
-
-                  {currentData.chargingDemand}
-
-                  </span>
-
-                  </h2>
+</div>
+                  
                 </div>
 
                 <div className="glass-card">
                   <h4>High Risk Vehicles</h4>
+                  <div className="summary-row">
 
-                  <h2>
+  <div className="summary-item">
+    <span className="summary-label">Initial:</span>
+    <span className="summary-value">
+      {timeline[0].highRisk}
+    </span>
+  </div>
 
-                  {timeline[0].highRisk}
+  <div className="summary-item">
+    <span className="summary-label">Final:</span>
+    <span className="summary-value final">
+      {currentData.highRisk}
+    </span>
+  </div>
 
-                  <span style={{ color:"#ef4444" }}>
-
-                  ↓
-
-                  {currentData.highRisk}
-
-                  </span>
-
-                  </h2>
+</div>
+                  
                 </div>
               </div>
 
@@ -421,7 +438,7 @@ export default function SimulationReplay() {
                   className="btn btn-primary"
                   onClick={() => window.print()}
                 >
-                  <Download size={16} />
+                  
                   Export Report
                 </button>
 

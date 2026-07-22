@@ -4,23 +4,26 @@ import { api } from '../api';
 import { GlassCard } from '../components/ui';
 
 const REPORT_TYPES = [
-  { id: 'daily-fleet', name: 'Daily Fleet Report', description: 'Full snapshot of fleet status, utilization and health.' },
-  { id: 'battery-health', name: 'Battery Health Report', description: 'Battery degradation, risk levels and replacement forecast.' },
-  { id: 'charging', name: 'Charging Report', description: 'Station utilization, efficiency and cost breakdown.' },
-  { id: 'maintenance', name: 'Maintenance Report', description: 'Service history and upcoming maintenance schedule.' },
-  { id: 'utilization', name: 'Vehicle Utilization Report', description: 'Active hours, distance and route efficiency per vehicle.' },
-  { id: 'alert-summary', name: 'Alert Summary Report', description: 'Critical, warning and informational alerts over the period.' }
+  { id: 'fleet-analysis', name: 'Fleet Analysis Report', description: 'Complete fleet KPIs, utilization, operational performance and AI insights.' },
+  { id: 'battery-health', name: 'Battery Health Report', description: 'Battery degradation, SOH analysis and replacement forecast.' },
+  { id: 'charging', name: 'Charging Report', description: 'Charging station utilization and charging efficiency.' },
+  { id: 'maintenance', name: 'Maintenance Report', description: 'Maintenance history, schedules and AI recommendations.' },
+  { id: 'alert-summary', name: 'Alert Summary Report', description: 'Critical alerts, warning trends and operational incidents.' }
 ];
 
 export default function Reports() {
   const [generating, setGenerating] = useState(null);
   const [done, setDone] = useState({});
+  const [selectedReport, setSelectedReport] = useState(null);
 
   async function generate(id) {
     setGenerating(id);
     try {
+       setSelectedReport(id);   // <-- add this
+
       await api.generateReport(id);
       setDone((d) => ({ ...d, [id]: true }));
+      setSelectedReport(id);
     } catch {
       // no-op — button returns to idle state
     } finally {
@@ -72,6 +75,29 @@ export default function Reports() {
           Every generated report includes an AI summary, prioritized recommendations and the relevant data tables — delivered as a downloadable PDF.
         </p>
       </GlassCard>
+      {/*<div style={{ marginTop: 30 }}>
+
+{selectedReport==="fleet-analysis" && (
+    <FleetAnalysisReport />
+)}
+
+{selectedReport==="battery-health" && (
+    <BatteryHealthReport />
+)}
+
+{selectedReport==="charging" && (
+    <ChargingReport />
+)}
+
+{selectedReport==="maintenance" && (
+    <MaintenanceReport />
+)}
+
+{selectedReport==="alert-summary" && (
+    <AlertSummaryReport />
+)}
+
+</div> */}
 
       <style>{`
         .spin { animation: spin 0.8s linear infinite; }

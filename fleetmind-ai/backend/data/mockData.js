@@ -269,11 +269,10 @@ const SIMULATOR_SCENARIOS = {
 };
 
 const REPORT_TYPES = [
-  { id: 'daily-fleet', name: 'Daily Fleet Report', description: 'Full snapshot of fleet status, utilization and health.' },
+  { id: 'fleet-analysis', name: 'Fleet Analysis Report', description: 'Full snapshot of fleet status, utilization and health.' },
   { id: 'battery-health', name: 'Battery Health Report', description: 'Battery degradation, risk levels and replacement forecast.' },
   { id: 'charging', name: 'Charging Report', description: 'Station utilization, efficiency and cost breakdown.' },
   { id: 'maintenance', name: 'Maintenance Report', description: 'Service history and upcoming maintenance schedule.' },
-  { id: 'utilization', name: 'Vehicle Utilization Report', description: 'Active hours, distance and route efficiency per vehicle.' },
   { id: 'alert-summary', name: 'Alert Summary Report', description: 'Critical, warning and informational alerts over the period.' }
 ];
 

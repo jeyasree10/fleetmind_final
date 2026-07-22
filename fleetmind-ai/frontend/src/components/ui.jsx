@@ -2,8 +2,10 @@ import React from 'react';
 
 export const STATUS_COLORS = {
   Active: 'badge-green',
+  'On Route': 'badge-green',
   Charging: 'badge-cyan',
   Maintenance: 'badge-amber',
+  'In Maintenance': 'badge-amber',
   'High Risk': 'badge-red',
   Idle: 'badge-muted'
 };
@@ -19,8 +21,10 @@ export const RISK_COLORS = {
 
 export const DOT_COLORS = {
   Active: 'var(--green)',
+  'On Route': 'var(--green)',
   Charging: 'var(--cyan)',
   Maintenance: 'var(--amber)',
+  'In Maintenance': 'var(--amber)',
   'High Risk': 'var(--red)',
   Idle: 'var(--text-muted)'
 };

@@ -14,16 +14,37 @@ const SUGGESTIONS = [
   'Which batteries should be replaced?',
   'Which charger is overloaded?'
 ];
-
+const CHAT_STORAGE_KEY = "fleetmind-ai-chat";
 export default function Copilot() {
-  const [messages, setMessages] = useState([
+  const user = null;
+
+  const username = user?.name || "";
+
+  const greeting = username
+    ? `Hi ${username}, I'm your FleetMind AI Copilot.`
+    : "Hi! I'm your FleetMind AI Copilot.";
+
+  const defaultMessage = [
     {
-      role: 'ai',
-      text: "Hi Rohan, I'm your FleetMind AI Copilot. Ask me about vehicle health, charging stations, alerts or maintenance — I'll pull live fleet data and explain what's happening.",
+      role: "ai",
+      text: `${greeting} Ask me about vehicle health, charging stations, alerts or maintenance — I'll pull live fleet data and explain what's happening.`,
       list: [],
       chart: null
     }
-  ]);
+  ];
+  const [messages, setMessages] = useState(() => {
+
+  const savedChat = localStorage.getItem(CHAT_STORAGE_KEY);
+
+  if (savedChat) {
+
+    return JSON.parse(savedChat);
+
+  }
+
+  return defaultMessage;
+
+});
   const [input, setInput] = useState('');
   const [typing, setTyping] = useState(false);
   const scrollRef = useRef(null);
@@ -31,6 +52,17 @@ export default function Copilot() {
   useEffect(() => {
     scrollRef.current?.scrollTo({ top: scrollRef.current.scrollHeight, behavior: 'smooth' });
   }, [messages, typing]);
+  useEffect(() => {
+
+  localStorage.setItem(
+
+    CHAT_STORAGE_KEY,
+
+    JSON.stringify(messages)
+
+  );
+
+}, [messages]);
 
   async function send(query) {
     const q = query.trim();
@@ -47,6 +79,13 @@ export default function Copilot() {
       setTyping(false);
     }
   }
+  function clearChat() {
+
+  localStorage.removeItem(CHAT_STORAGE_KEY);
+
+  setMessages(defaultMessage);
+
+}
 
   return (
     <div className="chat-shell fade-in">
@@ -110,7 +149,14 @@ export default function Copilot() {
         {SUGGESTIONS.map((s) => (
           <button key={s} className="suggestion-chip" onClick={() => send(s)}>{s}</button>
         ))}
+        <button
+    className="suggestion-chip"
+    onClick={clearChat}
+>
+    Clear Chat
+</button>
       </div>
+      
 
       <form
         className="chat-input-bar"
