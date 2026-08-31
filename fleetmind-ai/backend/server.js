@@ -27,6 +27,55 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 4000;
 let lastIntent = null;
+
+const authService = require("./services/authService");
+const jwt = require("jsonwebtoken");
+
+// Middleware to authenticate JWT token
+function authenticateToken(req, res, next) {
+  const authHeader = req.headers['authorization'];
+  const token = authHeader && authHeader.split(' ')[1];
+  if (!token) {
+    return res.status(401).json({ error: 'Access token required' });
+  }
+  
+  jwt.verify(token, authService.JWT_SECRET, (err, user) => {
+    if (err) {
+      return res.status(403).json({ error: 'Invalid or expired token' });
+    }
+    req.user = user;
+    next();
+  });
+}
+
+// Authentication Routes
+app.post('/api/auth/login', async (req, res) => {
+  const { username, password } = req.body;
+  try {
+    const data = await authService.login(username, password);
+    res.json({ success: true, ...data });
+  } catch (err) {
+    res.status(400).json({ success: false, error: err.message });
+  }
+});
+
+app.post('/api/auth/register', async (req, res) => {
+  try {
+    const data = await authService.register(req.body);
+    res.json({ success: true, ...data });
+  } catch (err) {
+    res.status(400).json({ success: false, error: err.message });
+  }
+});
+
+app.put('/api/auth/me', authenticateToken, async (req, res) => {
+  try {
+    const updatedManager = await authService.updateProfile(req.user.id, req.body);
+    res.json(updatedManager);
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
+});
 let lastContext = null;
 
 

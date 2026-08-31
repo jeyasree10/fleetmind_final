@@ -1,4 +1,3 @@
-
 [
   {
     "id": "MGR-001",
@@ -44,5 +43,29 @@
     "region": "Mumbai",
     "depotsManaged": "3",
     "employeeId": "FM-9908"
+  },
+  {
+    "id": "MGR-1784745391624",
+    "username": "Anushree",
+    "passwordHash": "$2b$10$fE3yzZs4kIW7wKmFd7FWWOkRM.9CdDapZ91VdiYkrZRVTxAdOq5EG",
+    "name": "anushree",
+    "role": "Fleet Manager",
+    "email": "anushree@gmail.com",
+    "phone": "1234567890",
+    "region": "mumbai",
+    "depotsManaged": "1",
+    "employeeId": "FM-009"
+  },
+  {
+    "id": "MGR-1787995201032",
+    "username": "jeyasree",
+    "passwordHash": "$2b$10$/wifQew7/MiIGAlD/FO98et8J6OdokP20xpNFgptd6/DFy6suZmPW",
+    "name": "S. Jeyasree",
+    "role": "Fleet Manager",
+    "email": "jeyasreesreenivasan@gmail.com",
+    "phone": "9004770598",
+    "region": "mumbai",
+    "depotsManaged": "1",
+    "employeeId": "FM-2006"
   }
 ]

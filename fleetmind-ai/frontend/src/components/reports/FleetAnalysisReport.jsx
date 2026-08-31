@@ -143,16 +143,7 @@ export default function FleetAnalysisReport() {
 
           </div>
 
-          <button
-            className="btn btn-primary"
-            onClick={() => {
-    alert("PDF Generator will be connected next.");
-  }}
->
           
-            <Download size={16} />
-            Export PDF
-          </button>
 
         </div>
         

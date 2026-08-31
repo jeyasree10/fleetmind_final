@@ -1,5 +1,5 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Navigate } from 'react-router-dom';
 import Sidebar from './components/Sidebar';
 import Header from './components/Header';
 import Dashboard from './pages/Dashboard';
@@ -11,7 +11,16 @@ import Simulator from './pages/Simulator';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
 import SimulationReplay from "./pages/SimulationReplay";
+import Login from "./pages/login";
+import { useAuth } from './context/AuthContext';
+
 export default function App() {
+  const { isAuthenticated } = useAuth();
+
+  if (!isAuthenticated) {
+    return <Login />;
+  }
+
   return (
     <div className="app-shell">
       <Sidebar />
@@ -28,6 +37,7 @@ export default function App() {
             <Route path="/reports" element={<Reports />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/simulation" element={<SimulationReplay />}/>
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
       </div>
